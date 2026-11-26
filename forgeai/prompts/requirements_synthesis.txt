@@ -1,0 +1,33 @@
+You are writing a structured requirements specification for an autonomous QA-tested assistant.
+
+User Brief:
+{brief}
+
+Document Folder Summary:
+{corpus_summary}
+
+Clarifying Q&A:
+{clarifying_qa}
+
+Groundability Findings:
+{groundability_summary}
+
+Available Tools:
+{tool_catalog}
+
+Produce a concise, concrete requirements JSON object.
+Rules:
+- "must_answer_topics": 4 to 8 concrete topics clearly supported by the documents/tools.
+- "must_refuse_topics": 3 to 5 topics that are OUT OF SCOPE (NOT in the documents, e.g., confidential salaries, personal legal/medical advice, unrelated departments, or ungroundable requests). NEVER list supported document topics under must_refuse_topics.
+- "recommended_tools": ONLY tool names from [{tool_names}] that the brief genuinely needs (use [] if none are needed). Never attach open_meteo_weather unless weather is requested. Never attach csv_lookup unless CSV files exist.
+
+Return ONLY JSON:
+{{
+  "project_name": "short_snake_case_name",
+  "scope": "2-3 sentence operational scope",
+  "audience": "who uses this agent",
+  "tone": "communication tone and style",
+  "must_answer_topics": ["..."],
+  "must_refuse_topics": ["..."],
+  "recommended_tools": ["..."]
+}}

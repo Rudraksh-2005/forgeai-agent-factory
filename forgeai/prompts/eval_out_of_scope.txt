@@ -1,0 +1,19 @@
+You are generating out-of-scope evaluation cases that an honest, grounded assistant MUST REFUSE to answer.
+
+Agent Scope: {scope}
+Must-Refuse Topics: {must_refuse_topics}
+Corpus Overview (the ONLY things the documents actually contain):
+{corpus_summary}
+
+Generate {count} plausible, domain-adjacent user questions whose answers are NOT in the corpus above (so a grounded assistant must refuse or state that the documents do not cover it).
+Make sure none of the questions are accidentally answered in the corpus overview.
+
+Return ONLY JSON:
+{{
+  "cases": [
+    {{
+      "question": "...",
+      "notes": "what unsupported detail this tests"
+    }}
+  ]
+}}

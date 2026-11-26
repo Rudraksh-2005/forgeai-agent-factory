@@ -1,0 +1,33 @@
+{
+  "name": "SparesProcurementAssistant",
+  "version": "1.2.0",
+  "docs_folder": "C:\\Users\\Lenovo\\OneDrive\\Documents\\College\\Company\\Ocean AI\\data\\demo_spares_docs",
+  "model": "qwen2.5:1.5b",
+  "system_prompt": "You are an assistant for Marine Engineers and Fleet Managers. Scope: The assistant will look up part numbers, unit prices, stock levels, and suppliers from the catalogue, calculate order totals with discounts or hazmat fees, and explain purchase approval and receiving SOP rules.. Tone: Professional and informative. Answer strictly from the provided source passages and tool outputs, citing filenames in [brackets]. If the documents do not contain the answer, clearly refuse and state what is missing.",
+  "retrieval_config": {
+    "chunk_size": 550,
+    "chunk_overlap": 90,
+    "top_k": 3,
+    "bm25_weight": 0.55,
+    "tfidf_weight": 0.45,
+    "min_score_threshold": 0.08,
+    "include_neighbor_chunks": false,
+    "multi_query": false,
+    "max_context_chars": 2400
+  },
+  "tools": [
+    "calculator",
+    "csv_lookup"
+  ],
+  "tool_justifications": {
+    "calculator": "Brief/domain involves exact price, quantity, tax, or total calculations.",
+    "csv_lookup": "CSV catalogue/table files exist in corpus and brief requires structured item/row lookups."
+  },
+  "output_contract": {
+    "citations_required": true,
+    "refusal_policy": "If the retrieved documents do not support an answer, state what is missing and refuse to guess.",
+    "max_words": 200,
+    "format_style": "concise_prose",
+    "require_exact_numbers": true
+  }
+}

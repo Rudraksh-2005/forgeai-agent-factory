@@ -1,0 +1,8 @@
+Synthesis prompt for Demo 2 (Ship-Spares Procurement Corpus):
+
+Generate a realistic procurement dataset for a marine engineering & spares team:
+1. `spares_catalogue.csv` (18 rows): columns `part_id,part_name,subsystem,unit_price_usd,stock_qty,min_reorder_qty,lead_time_days,supplier_id,supplier_name,hazmat_class`. Include realistic marine spare parts (fuel injector nozzles, cylinder head gaskets, turbocharger bearings, bilge pump impellers, ballast valve actuators, lube oil filter cartridges, etc.) with varying prices, stock levels, and lead times across 3 suppliers (`SUP-NORDIC`, `SUP-BALTIC`, `SUP-PACIFIC`).
+2. `supplier_terms_and_sla.pdf` (2 pages): Supplier-specific payment terms, bulk discount tiers (e.g., SUP-NORDIC 5% discount for orders >= $2,500, net-30; SUP-BALTIC 3% discount for >= 10 units of same SKU, net-45; SUP-PACIFIC expedite surcharge 12% for air-freight urgent dispatch), warranty periods (12 months OEM, 6 months aftermarket), and customs/hazmat handling fees ($120 flat fee for hazmat_class != None).
+3. `vessel_procurement_sop.pdf` (2 pages): Purchase approval authority matrix (Marine Superintendent up to $3,000; Fleet Technical Manager $3,001 to $15,000; VP Operations above $15,000), emergency AOG/vessel-off-hire priority rules, mandatory 3-quote rule above $5,000 unless sole-source OEM, and receiving inspection tolerances (reject shipments missing class certificate or damaged seals).
+
+Ensure cross-document workflows: looking up part price & supplier in `spares_catalogue.csv`, applying supplier discount/hazmat fee from `supplier_terms_and_sla.pdf`, and checking approval authority from `vessel_procurement_sop.pdf`.

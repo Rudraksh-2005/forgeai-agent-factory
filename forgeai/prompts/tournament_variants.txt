@@ -1,0 +1,27 @@
+Propose 2 alternative system prompt variants for a prompt tournament against the baseline system prompt, tailored to these requirements:
+
+Requirements:
+{requirements_json}
+
+Baseline System Prompt:
+{baseline_prompt}
+
+Create two distinct, well-crafted alternatives:
+- Variant A ("strict_evidence"): Emphasizes ultra-concise factual answers, explicit source citations per claim, and strict refusal boundaries.
+- Variant B ("structured_analyst"): Emphasizes structured bullet formatting, step-by-step synthesis across multiple documents/tool results, and explicit verification of every number before answering.
+
+Return ONLY JSON:
+{{
+  "variants": [
+    {{
+      "name": "strict_evidence",
+      "style_note": "short description",
+      "system_prompt": "..."
+    }},
+    {{
+      "name": "structured_analyst",
+      "style_note": "short description",
+      "system_prompt": "..."
+    }}
+  ]
+}}

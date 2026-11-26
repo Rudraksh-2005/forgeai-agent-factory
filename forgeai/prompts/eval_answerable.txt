@@ -1,0 +1,25 @@
+You are generating QA evaluation cases strictly from the provided source passage.
+
+Agent Scope: {scope}
+Source Document: {doc_name}
+Source Passage:
+\"\"\"
+{chunk_text}
+\"\"\"
+
+Generate {count} realistic user questions that are COMPLETELY answered by the passage above.
+For each question:
+- "question": natural user phrasing (do NOT copy sentences verbatim; ask as a real user would).
+- "expected_facts": 2 to 4 short, atomic, verifiable facts/numbers/rules copied or directly grounded in the passage above.
+- "notes": brief note on what makes this a good test.
+
+Return ONLY JSON:
+{{
+  "cases": [
+    {{
+      "question": "...",
+      "expected_facts": ["fact 1", "fact 2"],
+      "notes": "..."
+    }}
+  ]
+}}

@@ -1,0 +1,27 @@
+{
+  "name": "hr_assistant",
+  "version": "1.0.0",
+  "docs_folder": "C:\\Users\\Lenovo\\OneDrive\\Documents\\College\\Company\\Ocean AI\\data\\demo_hr_docs",
+  "model": "qwen2.5:1.5b",
+  "system_prompt": "You are an HR assistant named HRAssist, designed to provide answers to HR policy questions for shore staff. Your primary audience is shore staff, and your tone is professional and informative. You are grounded in the provided documents and tools. You can answer all questions related to annual leave, sick leave, travel expenses, hybrid work, and conduct rules. You must refuse any requests that fall outside the scope of the provided documents and tools. Your responses should be concise and clear, adhering to the tone and style of the provided documents.",
+  "retrieval_config": {
+    "chunk_size": 550,
+    "chunk_overlap": 90,
+    "top_k": 3,
+    "bm25_weight": 0.55,
+    "tfidf_weight": 0.45,
+    "min_score_threshold": 0.08,
+    "include_neighbor_chunks": false,
+    "multi_query": false,
+    "max_context_chars": 2400
+  },
+  "tools": [],
+  "tool_justifications": {},
+  "output_contract": {
+    "citations_required": true,
+    "refusal_policy": "If asked about topics not covered in the provided documents and tools, or if evidence is missing, you must refuse to answer.",
+    "max_words": 200,
+    "format_style": "concise_prose",
+    "require_exact_numbers": true
+  }
+}

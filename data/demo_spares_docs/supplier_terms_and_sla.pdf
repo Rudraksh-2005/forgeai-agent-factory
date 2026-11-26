@@ -1,0 +1,103 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Length 1037 >>
+stream
+BT
+/F2 13 Tf
+50 755 Td
+(OceanLine Procurement - Approved Supplier Terms & SLA \(PROC-SLA-01\) - Page 1) Tj
+/F1 10 Tf
+0 -24 Td
+(1. Approved Supplier Commercial Terms) Tj
+0 -14 Td
+0 -4 Td
+(SUP-NORDIC \(Nordic Marine Engineering\): Payment terms Net-30. Orders with gross) Tj
+0 -14 Td
+(merchandise subtotal of $2,500 USD or more qualify for a 5% volume discount. Standard) Tj
+0 -14 Td
+(OEM warranty is 12 months from vessel delivery.) Tj
+0 -14 Td
+0 -4 Td
+(SUP-BALTIC \(Baltic Valve & Pump Co\): Payment terms Net-45. Ordering 10 or more units of) Tj
+0 -14 Td
+(the same SKU in a single PO qualifies for a 3% unit-price discount. Standard warranty is) Tj
+0 -14 Td
+(12 months on valves/actuators and 6 months on elastomeric seals.) Tj
+0 -14 Td
+0 -4 Td
+(SUP-PACIFIC \(Pacific Marine Supply\): Payment terms Net-30. No standard volume discount.) Tj
+0 -14 Td
+(Urgent air-freight expedite service reduces standard lead time by 50% \(rounded up\) for a) Tj
+0 -14 Td
+(mandatory 12% expedite surcharge on merchandise subtotal.) Tj
+0 -14 Td
+0 -4 Td
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 794 >>
+stream
+BT
+/F2 13 Tf
+50 755 Td
+(OceanLine Procurement - Approved Supplier Terms & SLA \(PROC-SLA-01\) - Page 2) Tj
+/F1 10 Tf
+0 -24 Td
+(2. Dangerous Goods and Hazmat Handling) Tj
+0 -14 Td
+0 -4 Td
+(Any line item in spares_catalogue.csv with a hazmat_class other than 'None' \(such as) Tj
+0 -14 Td
+(Class 2.2, Class 3, or Class 9\) incurs a flat $120 USD Dangerous Goods documentation and) Tj
+0 -14 Td
+(port-handling fee per purchase order, regardless of supplier.) Tj
+0 -14 Td
+0 -4 Td
+(3. Warranty Claims and Defective Returns) Tj
+0 -14 Td
+0 -4 Td
+(Defective spares discovered within warranty must be reported with photographs and Chief) Tj
+0 -14 Td
+(Engineer log extract within 15 days. Suppliers must ship replacement units within 5) Tj
+0 -14 Td
+(business days at supplier cost.) Tj
+0 -14 Td
+0 -4 Td
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000266 00000 n 
+0000001355 00000 n 
+0000001491 00000 n 
+0000002336 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+2472
+%%EOF

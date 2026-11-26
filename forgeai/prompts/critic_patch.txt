@@ -1,0 +1,23 @@
+You are diagnosing failures in an automated QA evaluation run and proposing ONE targeted, surgical fix to the system prompt (NOT a full rewrite).
+
+Agent Requirements Scope: {scope}
+Current System Prompt:
+\"\"\"
+{system_prompt}
+\"\"\"
+
+Failing Cases Summary (category={target_category}):
+{failure_details}
+
+Propose a targeted edit to fix ONLY the observed failure pattern without breaking existing strengths.
+Choose one edit action:
+- "append_rule": append 1-3 concrete sentences/rules to the end of the system prompt.
+- "replace_section": replace an exact existing substring ("target_substring") with an improved "replacement_substring".
+
+Return ONLY JSON:
+{{
+  "action": "append_rule | replace_section",
+  "target_substring": "exact substring from current system prompt if replace_section, else empty",
+  "replacement_substring": "new text to append or replace",
+  "why": "concise explanation of how this fixes the listed case_ids"
+}}

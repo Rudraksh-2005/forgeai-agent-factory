@@ -1,0 +1,59 @@
+[
+  {
+    "iteration": 1,
+    "target_category": "prompt_defect",
+    "what_changed": "Appended rule to system_prompt: 'For questions related to hybrid work, please refer to the 'Hybrid Work Policy' document. T'",
+    "why": "This edit clarifies the scope of the system prompt for hybrid work questions, ensuring that the assistant can provide relevant answers without deviating from the primary focus on HR policy questions. This targeted fix addresses the ambiguity in the prompt and ensures that the assistant remains aligned with its intended purpose.",
+    "failures_addressed": [
+      "EV-04",
+      "EV-11",
+      "EV-12",
+      "EV-16"
+    ],
+    "score_before": 0.8333,
+    "score_after": 0.7083,
+    "kept": false,
+    "details": {
+      "action": "append_rule",
+      "added_chars": 260
+    }
+  },
+  {
+    "iteration": 2,
+    "target_category": "prompt_defect",
+    "what_changed": "Appended rule to system_prompt: 'For questions that fall outside the scope of the provided documents and tools, please refe'",
+    "why": "This edit clarifies the scope of the system prompt, ensuring that it does not answer questions outside the provided documents and tools, thereby fixing the observed failure pattern.",
+    "failures_addressed": [
+      "EV-04",
+      "EV-11",
+      "EV-12",
+      "EV-16"
+    ],
+    "score_before": 0.8333,
+    "score_after": 0.7917,
+    "kept": false,
+    "details": {
+      "action": "append_rule",
+      "added_chars": 169
+    }
+  },
+  {
+    "iteration": 3,
+    "target_category": "prompt_defect",
+    "what_changed": "Appended rule to system_prompt: 'For questions outside the scope of the provided documents and tools, please refer to the H'",
+    "why": "This edit clarifies the system's limitations, ensuring that users are aware of the scope of the provided documents and tools, thereby preventing incorrect answers to questions that fall outside the scope. This is particularly useful for cases where the candidate answer states that the minimum number of consecutive working days required for a self-certified absence is 3 consecutive working days, as it provides a specific fact from the context and tool outputs.",
+    "failures_addressed": [
+      "EV-04",
+      "EV-11",
+      "EV-12",
+      "EV-16"
+    ],
+    "score_before": 0.8333,
+    "score_after": 0.8333,
+    "kept": false,
+    "details": {
+      "action": "append_rule",
+      "added_chars": 185
+    }
+  }
+]

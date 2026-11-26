@@ -1,0 +1,32 @@
+[
+  {
+    "candidate_name": "baseline",
+    "style_note": "Initial generated prompt",
+    "pass_rate": 1.0,
+    "grounded_rate": 1.0,
+    "avg_fact_recall": 1.0,
+    "refusal_accuracy": 1.0,
+    "sample_size": 6,
+    "selected": true
+  },
+  {
+    "candidate_name": "strict_evidence",
+    "style_note": "Emphasizes ultra-concise factual answers, explicit source citations per claim, and strict refusal boundaries.",
+    "pass_rate": 1.0,
+    "grounded_rate": 1.0,
+    "avg_fact_recall": 1.0,
+    "refusal_accuracy": 1.0,
+    "sample_size": 6,
+    "selected": false
+  },
+  {
+    "candidate_name": "structured_analyst",
+    "style_note": "Emphasizes structured bullet formatting, step-by-step synthesis across multiple documents/tool results, and explicit verification of every number before answering.",
+    "pass_rate": 1.0,
+    "grounded_rate": 1.0,
+    "avg_fact_recall": 1.0,
+    "refusal_accuracy": 1.0,
+    "sample_size": 6,
+    "selected": false
+  }
+]

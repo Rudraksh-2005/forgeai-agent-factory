@@ -1,0 +1,19 @@
+part_id,part_name,subsystem,unit_price_usd,stock_qty,min_reorder_qty,lead_time_days,supplier_id,supplier_name,hazmat_class
+SP-101,Main Engine Fuel Injector Nozzle,Propulsion,245.00,14,6,7,SUP-NORDIC,Nordic Marine Engineering,None
+SP-102,Cylinder Head Gasket Kit,Propulsion,380.00,5,4,10,SUP-NORDIC,Nordic Marine Engineering,None
+SP-103,Turbocharger Thrust Bearing Set,Propulsion,1120.00,2,2,14,SUP-NORDIC,Nordic Marine Engineering,None
+SP-104,Piston Ring Compression Set,Propulsion,490.00,8,4,9,SUP-NORDIC,Nordic Marine Engineering,None
+SP-201,Bilge Pump Bronze Impeller,Aux Machinery,165.00,19,8,5,SUP-BALTIC,Baltic Valve & Pump Co,None
+SP-202,Ballast Butterfly Valve Actuator,Ballast System,640.00,4,3,12,SUP-BALTIC,Baltic Valve & Pump Co,None
+SP-203,Cooling Sea Water Pump Mechanical Seal,Aux Machinery,88.50,28,10,4,SUP-BALTIC,Baltic Valve & Pump Co,None
+SP-204,Lube Oil Duplex Filter Cartridge,Lubrication,42.00,45,20,3,SUP-BALTIC,Baltic Valve & Pump Co,None
+SP-205,Steering Gear Hydraulic Hose Assembly,Deck & Steering,310.00,6,4,6,SUP-BALTIC,Baltic Valve & Pump Co,None
+SP-301,Refrigerant R404A Cylinder 10kg,HVAC & Reefer,195.00,7,5,8,SUP-PACIFIC,Pacific Marine Supply,Class 2.2
+SP-302,Lithium Battery Pack for GMDSS EPIRB,Navigation & Safety,275.00,9,4,11,SUP-PACIFIC,Pacific Marine Supply,Class 9
+SP-303,CO2 Fire Suppression Pilot Solenoid,Fire Safety,415.00,3,2,10,SUP-PACIFIC,Pacific Marine Supply,Class 2.2
+SP-304,Radar Magnetron X-Band 25kW,Navigation & Safety,1850.00,1,2,18,SUP-PACIFIC,Pacific Marine Supply,None
+SP-305,Oily Water Separator Coalescer Element,Environmental,225.00,11,6,6,SUP-PACIFIC,Pacific Marine Supply,None
+SP-306,Emergency Generator AVR Module,Electrical,530.00,3,2,9,SUP-NORDIC,Nordic Marine Engineering,None
+SP-307,Boiler Sight Glass High-Pressure Kit,Steam & Boiler,135.00,12,5,5,SUP-BALTIC,Baltic Valve & Pump Co,None
+SP-308,Marine Anti-Seize Copper Compound 5kg,Consumables,78.00,16,6,4,SUP-PACIFIC,Pacific Marine Supply,Class 3
+SP-309,Shaft Line Stern Tube Lip Seal,Propulsion,960.00,2,2,15,SUP-NORDIC,Nordic Marine Engineering,None

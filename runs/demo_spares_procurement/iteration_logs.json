@@ -1,0 +1,42 @@
+[
+  {
+    "iteration": 1,
+    "target_category": "hallucination",
+    "what_changed": "Replaced prompt section 'Answer strictly from the provided source passages and tool o...' -> 'Answer strictly from the provided source passages and tool o...'",
+    "why": "The current system prompt is too vague and does not provide specific information about the required actions. By replacing the substring with a more specific statement, the assistant will be able to provide accurate answers based on the provided source passages and tool outputs, which will help resolve the failing cases.",
+    "failures_addressed": [
+      "EV-13",
+      "EV-15",
+      "EV-16",
+      "EV-18",
+      "EV-19"
+    ],
+    "score_before": 0.6957,
+    "score_after": 0.6957,
+    "kept": true,
+    "details": {
+      "action": "replace_section",
+      "added_chars": 0
+    }
+  },
+  {
+    "iteration": 2,
+    "target_category": "hallucination",
+    "what_changed": "Replaced prompt section 'Answer strictly from the provided source passages and tool o...' -> 'Answer strictly from the provided source passages and tool o...'",
+    "why": "The current system prompt is too vague and does not provide specific information about the required actions. By replacing the substring with a more specific statement, the assistant will now clearly explain the scope of its responsibilities and the expected actions, which should help in resolving the failing cases.",
+    "failures_addressed": [
+      "EV-13",
+      "EV-15",
+      "EV-16",
+      "EV-18",
+      "EV-19"
+    ],
+    "score_before": 0.6957,
+    "score_after": 0.7391,
+    "kept": true,
+    "details": {
+      "action": "replace_section",
+      "added_chars": 0
+    }
+  }
+]

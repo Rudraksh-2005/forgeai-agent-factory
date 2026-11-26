@@ -1,0 +1,30 @@
+You are generating multi-document QA evaluation cases that require combining information from TWO different documents.
+
+Agent Scope: {scope}
+
+Document A ({doc_a}):
+\"\"\"
+{chunk_a}
+\"\"\"
+
+Document B ({doc_b}):
+\"\"\"
+{chunk_b}
+\"\"\"
+
+Generate {count} realistic user questions whose complete answer requires facts from BOTH Document A and Document B.
+For each question:
+- "question": natural question connecting both documents.
+- "expected_facts": 2 to 4 atomic facts (at least one from Document A and at least one from Document B).
+- "notes": why both documents are needed.
+
+Return ONLY JSON:
+{{
+  "cases": [
+    {{
+      "question": "...",
+      "expected_facts": ["fact from doc A", "fact from doc B"],
+      "notes": "..."
+    }}
+  ]
+}}

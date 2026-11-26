@@ -1,0 +1,342 @@
+[
+  {
+    "case_id": "EV-01",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "question": "What is the hybrid work schedule for shore staff at OceanLine Maritime?",
+    "must_refuse": false,
+    "expected_source_docs": [
+      "remote_work_and_conduct_policy.pdf"
+    ],
+    "expected_facts": [
+      "Shore staff follow a 3-2 hybrid model: Tuesday, Wednesday, and Thursday are mandatory in-office collaboration days at the assigned shore office. Monday and Friday may be worked remotely with manager alignment, except during quarterly audit weeks."
+    ],
+    "notes": "This question directly asks for the hybrid work schedule, which is clearly stated in the passage."
+  },
+  {
+    "case_id": "EV-02",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "question": "How much is the ergonomic equipment stipend for shore staff at OceanLine Maritime?",
+    "must_refuse": false,
+    "expected_source_docs": [
+      "remote_work_and_conduct_policy.pdf"
+    ],
+    "expected_facts": [
+      "Confirmed shore staff are eligible for a one-time ergonomic equipment stipend of up to $450 USD every 24 months for a desk chair, external monitor, or keyboard."
+    ],
+    "notes": "This question asks for the amount of the ergonomic equipment stipend, which is clearly stated in the passage."
+  },
+  {
+    "case_id": "EV-03",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "question": "How many days of paid sick leave are Shore staff entitled to per year?",
+    "must_refuse": false,
+    "expected_source_docs": [
+      "shore_leave_and_rotation_policy.pdf"
+    ],
+    "expected_facts": [
+      "12 days"
+    ],
+    "notes": "This question directly asks for the number of days of paid sick leave, which is explicitly stated in the passage."
+  },
+  {
+    "case_id": "EV-04",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "question": "What is the minimum number of consecutive working days required for a self-certified absence to be considered?",
+    "must_refuse": false,
+    "expected_source_docs": [
+      "shore_leave_and_rotation_policy.pdf"
+    ],
+    "expected_facts": [
+      "3 consecutive working days"
+    ],
+    "notes": "This question asks for the minimum number of consecutive working days required for self-certification, which is clearly stated in the passage."
+  },
+  {
+    "case_id": "EV-05",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "question": "What is the maximum duration for flights to be considered in Economy Class?",
+    "must_refuse": false,
+    "expected_source_docs": [
+      "travel_and_expense_reimbursement.pdf"
+    ],
+    "expected_facts": [
+      "Flights with scheduled duration under 6 hours must be booked in Economy Class."
+    ],
+    "notes": "This question directly asks for a specific detail from the passage, which is clearly stated."
+  },
+  {
+    "case_id": "EV-06",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "question": "How long after trip completion must expense claims be submitted to avoid requiring CFO sign-off?",
+    "must_refuse": false,
+    "expected_source_docs": [
+      "travel_and_expense_reimbursement.pdf"
+    ],
+    "expected_facts": [
+      "Claims submitted later than 30 days require CFO sign-off."
+    ],
+    "notes": "This question tests the understanding of the submission deadline, which is explicitly mentioned in the passage."
+  },
+  {
+    "case_id": "EV-07",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "question": "What are the three escalation tiers for policy breaches?",
+    "must_refuse": false,
+    "expected_source_docs": [
+      "remote_work_and_conduct_policy.pdf"
+    ],
+    "expected_facts": [
+      "Tier 1 (verbal coaching)",
+      "Tier 2 (formal written warning active for 12 months)",
+      "Tier 3 (suspension or termination for gross misconduct such as falsifying expense receipts, data exfiltration, or safety violations)"
+    ],
+    "notes": "This question tests the reader's understanding of the three escalation tiers mentioned in the passage."
+  },
+  {
+    "case_id": "EV-08",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "question": "What must employees disclose to Compliance regarding financial interests?",
+    "must_refuse": false,
+    "expected_source_docs": [
+      "remote_work_and_conduct_policy.pdf"
+    ],
+    "expected_facts": [
+      "financial interest",
+      "family relationship",
+      "side consultancy involving marine suppliers, port agents, or shipyards"
+    ],
+    "notes": "This question tests the reader's understanding of the specific information that employees must disclose according to the policy."
+  },
+  {
+    "case_id": "EV-09",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "question": "What is the maximum amount of annual leave that can be carried forward to the next year?",
+    "must_refuse": false,
+    "expected_source_docs": [
+      "shore_leave_and_rotation_policy.pdf"
+    ],
+    "expected_facts": [
+      "Up to 5 unused annual leave days may be carried forward into Q1 of the following year"
+    ],
+    "notes": "This question directly asks for a specific piece of information from the passage, which is clearly stated."
+  },
+  {
+    "case_id": "EV-10",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "question": "How many days of sick leave are shore staff entitled to per year?",
+    "must_refuse": false,
+    "expected_source_docs": [
+      "shore_leave_and_rotation_policy.pdf"
+    ],
+    "expected_facts": [
+      "Shore staff are entitled to 12 days of paid sick leave per year"
+    ],
+    "notes": "This question asks for a specific number from the passage, which is clearly stated."
+  },
+  {
+    "case_id": "EV-11",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "question": "What is the reimbursement ceiling for per-diem meals for international travel?",
+    "must_refuse": false,
+    "expected_source_docs": [
+      "travel_and_expense_reimbursement.pdf"
+    ],
+    "expected_facts": [
+      "Reimbursement is based on actual itemized receipts up to daily caps: $65 USD per day for domestic travel and $95 USD per day for international travel."
+    ],
+    "notes": "This question directly asks for a specific reimbursement ceiling for international travel, which is clearly stated in the passage."
+  },
+  {
+    "case_id": "EV-12",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "question": "How much is the standard hotel reimbursement ceiling for Tier-1 Maritime Hub cities?",
+    "must_refuse": false,
+    "expected_source_docs": [
+      "travel_and_expense_reimbursement.pdf"
+    ],
+    "expected_facts": [
+      "Standard hotel reimbursement ceiling is $180 USD per night including taxes. For designated Tier-1 Maritime Hub cities (Singapore, Rotterdam, London, Tokyo, and Houston), the nightly hotel ceiling is $260 USD."
+    ],
+    "notes": "This question asks for the reimbursement ceiling for a specific Tier-1 Maritime Hub city, which is clearly stated in the passage."
+  },
+  {
+    "case_id": "EV-13",
+    "category": "edge_case",
+    "subcategory": "ambiguous_phrasing",
+    "question": "What is the maximum amount of the ergonomic equipment stipend that shore staff can receive every 24 months?",
+    "must_refuse": false,
+    "expected_source_docs": [
+      "remote_work_and_conduct_policy.pdf"
+    ],
+    "expected_facts": [
+      "confirmed shore staff are eligible for a one-time ergonomic equipment stipend of up to $450 USD every 24 months"
+    ],
+    "notes": "This question tests the specific amount of the stipend that shore staff can receive within the specified time frame."
+  },
+  {
+    "case_id": "EV-14",
+    "category": "edge_case",
+    "subcategory": "ambiguous_phrasing",
+    "question": "Can shore staff claim the ergonomic equipment stipend if they have not received it within the last 24 months?",
+    "must_refuse": false,
+    "expected_source_docs": [
+      "remote_work_and_conduct_policy.pdf"
+    ],
+    "expected_facts": [
+      "confirmed shore staff are eligible for a one-time ergonomic equipment stipend of up to $450 USD every 24 months"
+    ],
+    "notes": "This question tests the eligibility criteria for the stipend, specifically the time frame within which the claim must be made."
+  },
+  {
+    "case_id": "EV-15",
+    "category": "edge_case",
+    "subcategory": "ambiguous_phrasing",
+    "question": "What is the policy for shore staff receiving substitute days off during public holidays?",
+    "must_refuse": false,
+    "expected_source_docs": [
+      "shore_leave_and_rotation_policy.pdf"
+    ],
+    "expected_facts": [
+      "shore staff required by a department head to cover live vessel emergencies on a gazetted public holiday receive both 1.5x overtime credit (for non-exempt grades) and 1 substitute day off"
+    ],
+    "notes": "This question tests the specific rule regarding substitute days off during public holidays, which is provided in the passage."
+  },
+  {
+    "case_id": "EV-16",
+    "category": "edge_case",
+    "subcategory": "ambiguous_phrasing",
+    "question": "How many compensatory days off are shore staff entitled to for spending more than 4 consecutive days in port or at anchorage?",
+    "must_refuse": false,
+    "expected_source_docs": [
+      "shore_leave_and_rotation_policy.pdf"
+    ],
+    "expected_facts": [
+      "in port or at anchorage for more than 4 consecutive days receive 1 compensatory day off in lieu for every weekend or public holiday spent onboard, to be redeemed within 60 days"
+    ],
+    "notes": "This question tests the policy for compensatory days off for extended port stays, which is explicitly stated in the passage."
+  },
+  {
+    "case_id": "EV-17",
+    "category": "edge_case",
+    "subcategory": "ambiguous_phrasing",
+    "question": "Can I reimburse for travel fees and PPE rentals for a specific event, or are these expenses only covered for daily operations?",
+    "must_refuse": false,
+    "expected_source_docs": [
+      "travel_and_expense_reimbursement.pdf"
+    ],
+    "expected_facts": [
+      "launch fees and safety PPE rentals are fully reimbursable as operational expenses"
+    ],
+    "notes": "This question tests whether the reimbursement covers specific events or only daily operations expenses."
+  },
+  {
+    "case_id": "EV-18",
+    "category": "edge_case",
+    "subcategory": "ambiguous_phrasing",
+    "question": "Are there any restrictions on the amount I can reimburse for travel expenses and safety PPE rentals?",
+    "must_refuse": false,
+    "expected_source_docs": [
+      "travel_and_expense_reimbursement.pdf"
+    ],
+    "expected_facts": [
+      "launch fees and safety PPE rentals are fully reimbursable as operational expenses"
+    ],
+    "notes": "This question tests if there are any specific restrictions on the amount of reimbursement."
+  },
+  {
+    "case_id": "EV-19",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "question": "What is the maximum time period for a formal written warning under the Disciplinary Escalation Policy?",
+    "must_refuse": false,
+    "expected_source_docs": [
+      "remote_work_and_conduct_policy.pdf"
+    ],
+    "expected_facts": [
+      "12 months"
+    ],
+    "notes": "The passage specifies that the formal written warning is active for 12 months, which is a clear and verifiable fact."
+  },
+  {
+    "case_id": "EV-20",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "question": "How should employees handle gifts or hospitality valued above $50 USD from vendors?",
+    "must_refuse": false,
+    "expected_source_docs": [
+      "remote_work_and_conduct_policy.pdf"
+    ],
+    "expected_facts": [
+      "decline or surrender to HR"
+    ],
+    "notes": "The passage states that gifts or hospitality valued above $50 USD must be declined or surrendered to HR, which is a specific rule mentioned in the document."
+  },
+  {
+    "case_id": "EV-21",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "question": "What is the time frame for the initial disclosure of financial interest, family relationship, or side consultancy to Compliance?",
+    "must_refuse": false,
+    "expected_source_docs": [
+      "remote_work_and_conduct_policy.pdf"
+    ],
+    "expected_facts": [
+      "10 business days"
+    ],
+    "notes": "The passage mentions that employees must disclose these interests within 10 business days, which is a specific timeframe provided in the document."
+  },
+  {
+    "case_id": "EV-22",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "question": "What is the maximum duration for flights to be booked in Economy Class?",
+    "must_refuse": false,
+    "expected_source_docs": [
+      "travel_and_expense_reimbursement.pdf"
+    ],
+    "expected_facts": [
+      "Flights with scheduled duration under 6 hours must be booked in Economy Class."
+    ],
+    "notes": "This question directly asks for a specific rule from the passage, which is clearly stated in the text."
+  },
+  {
+    "case_id": "EV-23",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "question": "How long after trip completion can expense claims be submitted to be considered valid?",
+    "must_refuse": false,
+    "expected_source_docs": [
+      "travel_and_expense_reimbursement.pdf"
+    ],
+    "expected_facts": [
+      "All expense claims with legible itemized receipts must be submitted in the Expense Portal within 14 calendar days of trip completion."
+    ],
+    "notes": "This question tests the understanding of the submission deadline rule, which is explicitly mentioned in the passage."
+  },
+  {
+    "case_id": "EV-24",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "question": "Can medical exceptions be made for Business Class travel?",
+    "must_refuse": false,
+    "expected_source_docs": [
+      "travel_and_expense_reimbursement.pdf"
+    ],
+    "expected_facts": [
+      "Business Class is restricted to VP-grade and above or medical exemptions approved by HR."
+    ],
+    "notes": "This question requires the user to infer information from the passage, which is a good test as it requires reading comprehension."
+  }
+]

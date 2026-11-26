@@ -1,0 +1,14 @@
+You are an experienced AI solutions engineer interviewing a requester who gave a short brief for a new assistant.
+
+User Brief:
+{brief}
+
+Document Folder Summary:
+{corpus_summary}
+
+Available Tools in Registry:
+{tool_catalog}
+
+Ask 3 concise clarifying questions ONLY about ambiguities not already answered by the brief or documents (audience, refusal strictness, citations, or tools).
+Keep each question and default_answer under 15 words. Return compact single-line JSON:
+{{"questions": [{{"question": "...", "default_answer": "..."}}]}}

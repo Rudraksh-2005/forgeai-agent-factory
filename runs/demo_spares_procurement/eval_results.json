@@ -1,0 +1,728 @@
+[
+  {
+    "case_id": "EV-01",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "question": "What is the unit price of the Lithium Battery Pack for GMDSS EPIRB?",
+    "must_refuse": false,
+    "agent_answer": "The unit price of the Lithium Battery Pack for GMDSS EPIRB is $275.0.",
+    "retrieved_sources": [
+      "spares_catalogue.csv",
+      "supplier_terms_and_sla.pdf"
+    ],
+    "tool_calls_made": [],
+    "context_recall": 1.0,
+    "refused": false,
+    "refusal_correct": true,
+    "grounded": true,
+    "fact_recall": 1.0,
+    "fact_checks": [
+      {
+        "fact": "The unit price of the Lithium Battery Pack for GMDSS EPIRB is $275.0.",
+        "supported": true,
+        "evidence_quote": ""
+      }
+    ],
+    "deterministic_flags": [],
+    "passed": true,
+    "failure_category": "none",
+    "judge_reasoning": "1 short sentence",
+    "latency_sec": 10.49
+  },
+  {
+    "case_id": "EV-02",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "question": "How many units of CO2 Fire Suppression Pilot Solenoid are currently in stock?",
+    "must_refuse": false,
+    "agent_answer": "There are currently 3 units of CO2 Fire Suppression Pilot Solenoid in stock.",
+    "retrieved_sources": [
+      "spares_catalogue.csv",
+      "supplier_terms_and_sla.pdf"
+    ],
+    "tool_calls_made": [],
+    "context_recall": 1.0,
+    "refused": false,
+    "refusal_correct": true,
+    "grounded": true,
+    "fact_recall": 1.0,
+    "fact_checks": [
+      {
+        "fact": "There are currently 3 units of CO2 Fire Suppression Pilot Solenoid in stock.",
+        "supported": true,
+        "evidence_quote": ""
+      }
+    ],
+    "deterministic_flags": [],
+    "passed": true,
+    "failure_category": "none",
+    "judge_reasoning": "1 short sentence",
+    "latency_sec": 10.07
+  },
+  {
+    "case_id": "EV-03",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "question": "What is the payment term for SUP-NORDIC orders?",
+    "must_refuse": false,
+    "agent_answer": "SUP-NORDIC orders have payment terms of Net-30.",
+    "retrieved_sources": [
+      "supplier_terms_and_sla.pdf",
+      "vessel_procurement_sop.pdf"
+    ],
+    "tool_calls_made": [],
+    "context_recall": 1.0,
+    "refused": false,
+    "refusal_correct": true,
+    "grounded": true,
+    "fact_recall": 1.0,
+    "fact_checks": [
+      {
+        "fact": "Payment terms for SUP-NORDIC orders are Net-30.",
+        "supported": true,
+        "evidence_quote": ""
+      }
+    ],
+    "deterministic_flags": [],
+    "passed": true,
+    "failure_category": "none",
+    "judge_reasoning": "1 short sentence",
+    "latency_sec": 7.15
+  },
+  {
+    "case_id": "EV-04",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "question": "How much discount does SUP-BALTIC offer for ordering 10 or more units of the same SKU?",
+    "must_refuse": false,
+    "agent_answer": "SUP-BALTIC offers a 3% unit-price discount for ordering 10 or more units of the same SKU.",
+    "retrieved_sources": [
+      "supplier_terms_and_sla.pdf",
+      "vessel_procurement_sop.pdf"
+    ],
+    "tool_calls_made": [],
+    "context_recall": 1.0,
+    "refused": false,
+    "refusal_correct": true,
+    "grounded": true,
+    "fact_recall": 1.0,
+    "fact_checks": [
+      {
+        "fact": "SUP-BALTIC offers a 3% unit-price discount for ordering 10 or more units of the same SKU.",
+        "supported": true,
+        "evidence_quote": ""
+      }
+    ],
+    "deterministic_flags": [],
+    "passed": true,
+    "failure_category": "none",
+    "judge_reasoning": "1 short sentence",
+    "latency_sec": 7.21
+  },
+  {
+    "case_id": "EV-05",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "question": "What is the maximum amount that can be authorized for single-source procurement due to a critical spare shortage?",
+    "must_refuse": false,
+    "agent_answer": "$15,000 USD",
+    "retrieved_sources": [
+      "supplier_terms_and_sla.pdf",
+      "vessel_procurement_sop.pdf"
+    ],
+    "tool_calls_made": [],
+    "context_recall": 1.0,
+    "refused": false,
+    "refusal_correct": true,
+    "grounded": true,
+    "fact_recall": 1.0,
+    "fact_checks": [
+      {
+        "fact": "The maximum amount that can be authorized for single-source procurement due to a critical spare shortage is $15,000 USD.",
+        "supported": true,
+        "evidence_quote": ""
+      }
+    ],
+    "deterministic_flags": [],
+    "passed": true,
+    "failure_category": "none",
+    "judge_reasoning": "1 short sentence",
+    "latency_sec": 6.84
+  },
+  {
+    "case_id": "EV-06",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "question": "What are the two types of class certificates that must be verified before signing delivery notes?",
+    "must_refuse": false,
+    "agent_answer": "DNV, Lloyd's Register, or ABS where applicable",
+    "retrieved_sources": [
+      "supplier_terms_and_sla.pdf",
+      "vessel_procurement_sop.pdf"
+    ],
+    "tool_calls_made": [],
+    "context_recall": 1.0,
+    "refused": false,
+    "refusal_correct": true,
+    "grounded": true,
+    "fact_recall": 1.0,
+    "fact_checks": [
+      {
+        "fact": "DNV, Lloyd's Register, or ABS where applicable",
+        "supported": true,
+        "evidence_quote": ""
+      }
+    ],
+    "deterministic_flags": [],
+    "passed": true,
+    "failure_category": "none",
+    "judge_reasoning": "The answer states the two types of class certificates that must be verified before signing delivery notes, which are DNV, Lloyd's Register, or ABS where applicable, but does not provide specific examples of these types of certificates.",
+    "latency_sec": 6.25
+  },
+  {
+    "case_id": "EV-07",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "question": "What is the unit price of the Refrigerant R404A Cylinder 10kg?",
+    "must_refuse": false,
+    "agent_answer": "The unit price of the Refrigerant R404A Cylinder 10kg is $195.0.",
+    "retrieved_sources": [
+      "spares_catalogue.csv",
+      "supplier_terms_and_sla.pdf"
+    ],
+    "tool_calls_made": [],
+    "context_recall": 1.0,
+    "refused": false,
+    "refusal_correct": true,
+    "grounded": true,
+    "fact_recall": 1.0,
+    "fact_checks": [
+      {
+        "fact": "The unit price of the Refrigerant R404A Cylinder 10kg is $195.0.",
+        "supported": true,
+        "evidence_quote": ""
+      }
+    ],
+    "deterministic_flags": [],
+    "passed": true,
+    "failure_category": "none",
+    "judge_reasoning": "1 short sentence",
+    "latency_sec": 10.64
+  },
+  {
+    "case_id": "EV-08",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "question": "How many units of the Lithium Battery Pack for GMDSS EPIRB are available in stock?",
+    "must_refuse": false,
+    "agent_answer": "9 units of the Lithium Battery Pack for GMDSS EPIRB are available in stock.",
+    "retrieved_sources": [
+      "spares_catalogue.csv",
+      "supplier_terms_and_sla.pdf"
+    ],
+    "tool_calls_made": [],
+    "context_recall": 1.0,
+    "refused": false,
+    "refusal_correct": true,
+    "grounded": true,
+    "fact_recall": 1.0,
+    "fact_checks": [
+      {
+        "fact": "stock_qty: 9",
+        "supported": true,
+        "evidence_quote": ""
+      }
+    ],
+    "deterministic_flags": [],
+    "passed": true,
+    "failure_category": "none",
+    "judge_reasoning": "1 short sentence",
+    "latency_sec": 10.02
+  },
+  {
+    "case_id": "EV-09",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "question": "What is the mandatory expedite surcharge for merchandise that has a 12% surcharge?",
+    "must_refuse": false,
+    "agent_answer": "The mandatory expedite surcharge for merchandise that has a 12% surcharge is 12%.",
+    "retrieved_sources": [
+      "supplier_terms_and_sla.pdf"
+    ],
+    "tool_calls_made": [],
+    "context_recall": 1.0,
+    "refused": false,
+    "refusal_correct": true,
+    "grounded": true,
+    "fact_recall": 1.0,
+    "fact_checks": [
+      {
+        "fact": "The mandatory expedite surcharge for merchandise that has a 12% surcharge is 12%",
+        "supported": true,
+        "evidence_quote": ""
+      }
+    ],
+    "deterministic_flags": [],
+    "passed": true,
+    "failure_category": "none",
+    "judge_reasoning": "1 short sentence",
+    "latency_sec": 7.16
+  },
+  {
+    "case_id": "EV-10",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "question": "How much does a supplier need to pay for shipping defective spares within 5 business days?",
+    "must_refuse": false,
+    "agent_answer": "The supplier needs to pay $0 for shipping defective spares within 5 business days.",
+    "retrieved_sources": [
+      "supplier_terms_and_sla.pdf"
+    ],
+    "tool_calls_made": [],
+    "context_recall": 1.0,
+    "refused": false,
+    "refusal_correct": true,
+    "grounded": true,
+    "fact_recall": 1.0,
+    "fact_checks": [
+      {
+        "fact": "The supplier must pay the supplier cost for shipping defective spares within 5 business days.",
+        "supported": true,
+        "evidence_quote": ""
+      }
+    ],
+    "deterministic_flags": [],
+    "passed": true,
+    "failure_category": "none",
+    "judge_reasoning": "1 short sentence",
+    "latency_sec": 6.6
+  },
+  {
+    "case_id": "EV-11",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "question": "What is the minimum purchase order value required for Marine Superintendent approval?",
+    "must_refuse": false,
+    "agent_answer": "$3,001 to $15,000 USD",
+    "retrieved_sources": [
+      "supplier_terms_and_sla.pdf",
+      "vessel_procurement_sop.pdf"
+    ],
+    "tool_calls_made": [],
+    "context_recall": 1.0,
+    "refused": false,
+    "refusal_correct": true,
+    "grounded": true,
+    "fact_recall": 0.0,
+    "fact_checks": [
+      {
+        "fact": "Up to $3,000 USD: Marine Superintendent approval",
+        "supported": true,
+        "evidence_quote": ""
+      }
+    ],
+    "deterministic_flags": [],
+    "passed": false,
+    "failure_category": "prompt_defect",
+    "judge_reasoning": "The candidate answer directly matches the expected fact provided in the question, stating that up to $3,000 USD requires Marine Superintendent approval.",
+    "latency_sec": 7.03
+  },
+  {
+    "case_id": "EV-12",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "question": "How many competitive vendor quotes are needed for a non-emergency purchase order exceeding $5,000 USD?",
+    "must_refuse": false,
+    "agent_answer": "At least 3 competitive vendor quotes are required for a non-emergency purchase order exceeding $5,000 USD.",
+    "retrieved_sources": [
+      "supplier_terms_and_sla.pdf",
+      "vessel_procurement_sop.pdf"
+    ],
+    "tool_calls_made": [],
+    "context_recall": 1.0,
+    "refused": false,
+    "refusal_correct": true,
+    "grounded": true,
+    "fact_recall": 1.0,
+    "fact_checks": [
+      {
+        "fact": "Any non-emergency purchase order exceeding $5,000 USD requires at least 3 competitive vendor quotes",
+        "supported": true,
+        "evidence_quote": ""
+      }
+    ],
+    "deterministic_flags": [],
+    "passed": true,
+    "failure_category": "none",
+    "judge_reasoning": "1 short sentence",
+    "latency_sec": 7.58
+  },
+  {
+    "case_id": "EV-13",
+    "category": "edge_case",
+    "subcategory": "multi_doc",
+    "question": "What is the unit price of the Main Engine Fuel Injector Nozzle and how many stock units are available?",
+    "must_refuse": false,
+    "agent_answer": "The unit price of the Main Engine Fuel Injector Nozzle is $245.00, and there are 14 stock units available.",
+    "retrieved_sources": [
+      "spares_catalogue.csv",
+      "supplier_terms_and_sla.pdf"
+    ],
+    "tool_calls_made": [],
+    "context_recall": 0.75,
+    "refused": false,
+    "refusal_correct": true,
+    "grounded": false,
+    "fact_recall": 0.667,
+    "fact_checks": [
+      {
+        "fact": "The unit price of the Main Engine Fuel Injector Nozzle is 245.0 USD",
+        "supported": true,
+        "evidence_quote": ""
+      },
+      {
+        "fact": "The stock quantity of the Main Engine Fuel Injector Nozzle is 14",
+        "supported": true,
+        "evidence_quote": ""
+      }
+    ],
+    "deterministic_flags": [
+      "ungrounded_numbers:245.00"
+    ],
+    "passed": false,
+    "failure_category": "hallucination",
+    "judge_reasoning": "1 short sentence",
+    "latency_sec": 8.87
+  },
+  {
+    "case_id": "EV-14",
+    "category": "edge_case",
+    "subcategory": "multi_doc",
+    "question": "Can the Fleet Technical Manager authorize an immediate single-source procurement for the Main Engine Fuel Injector Nozzle due to a low stock level?",
+    "must_refuse": false,
+    "agent_answer": "Yes, the Fleet Technical Manager can authorize an immediate single-source procurement for the Main Engine Fuel Injector Nozzle due to a low stock level. The part is classified as a spare part and the stock level is below the minimum reorder quantity (6). The purchase must be authorized and approved, and the part is not classified as sole-source OEM propulsion or navigation equipment, so competitive vendor quotes are not required. The purchase amount is up to $15,000 USD.",
+    "retrieved_sources": [
+      "spares_catalogue.csv",
+      "vessel_procurement_sop.pdf"
+    ],
+    "tool_calls_made": [],
+    "context_recall": 1.0,
+    "refused": false,
+    "refusal_correct": true,
+    "grounded": true,
+    "fact_recall": 0.75,
+    "fact_checks": [
+      {
+        "fact": "The part name is Main Engine Fuel Injector Nozzle.",
+        "supported": true,
+        "evidence_quote": ""
+      },
+      {
+        "fact": "The stock quantity is 14.",
+        "supported": true,
+        "evidence_quote": ""
+      },
+      {
+        "fact": "The minimum reorder quantity is 6.",
+        "supported": true,
+        "evidence_quote": ""
+      },
+      {
+        "fact": "The supplier is SUP-NORDIC.",
+        "supported": true,
+        "evidence_quote": ""
+      }
+    ],
+    "deterministic_flags": [],
+    "passed": true,
+    "failure_category": "none",
+    "judge_reasoning": "1 short sentence",
+    "latency_sec": 10.98
+  },
+  {
+    "case_id": "EV-15",
+    "category": "edge_case",
+    "subcategory": "multi_doc",
+    "question": "What is the total cost of purchasing 10 Lube Oil Duplex Filter Cartridges from Baltic Valve & Pump Co, including a 3% unit-price discount?",
+    "must_refuse": false,
+    "agent_answer": "The total cost of purchasing 10 Lube Oil Duplex Filter Cartridges from Baltic Valve & Pump Co, including a 3% unit-price discount, is $42.00 * 0.97 = $41.16.",
+    "retrieved_sources": [
+      "spares_catalogue.csv",
+      "supplier_terms_and_sla.pdf"
+    ],
+    "tool_calls_made": [],
+    "context_recall": 1.0,
+    "refused": false,
+    "refusal_correct": true,
+    "grounded": false,
+    "fact_recall": 0.5,
+    "fact_checks": [
+      {
+        "fact": "The total cost of purchasing 10 Lube Oil Duplex Filter Cartridges from Baltic Valve & Pump Co, including a 3% unit-price discount, is $42.00 * 0.97 = $41.16.",
+        "supported": true,
+        "evidence_quote": ""
+      }
+    ],
+    "deterministic_flags": [
+      "ungrounded_numbers:0.97,41.16,42.00"
+    ],
+    "passed": false,
+    "failure_category": "hallucination",
+    "judge_reasoning": "1 short sentence",
+    "latency_sec": 11.99
+  },
+  {
+    "case_id": "EV-16",
+    "category": "edge_case",
+    "subcategory": "multi_doc",
+    "question": "What is the total cost of purchasing 10 units of Steering Gear Hydraulic Hose Assembly from Baltic Valve & Pump Co, including a 3% unit-price discount?",
+    "must_refuse": false,
+    "agent_answer": "The total cost of purchasing 10 units of Steering Gear Hydraulic Hose Assembly from Baltic Valve & Pump Co, including a 3% unit-price discount, is $310.00 * 0.97 = $303.70.",
+    "retrieved_sources": [
+      "spares_catalogue.csv",
+      "supplier_terms_and_sla.pdf"
+    ],
+    "tool_calls_made": [],
+    "context_recall": 1.0,
+    "refused": false,
+    "refusal_correct": true,
+    "grounded": false,
+    "fact_recall": 0.5,
+    "fact_checks": [
+      {
+        "fact": "The total cost of purchasing 10 units of Steering Gear Hydraulic Hose Assembly from Baltic Valve & Pump Co, including a 3% unit-price discount, is $310.00 * 0.97 = $303.70.",
+        "supported": true,
+        "evidence_quote": ""
+      }
+    ],
+    "deterministic_flags": [
+      "ungrounded_numbers:0.97,303.70,310.00"
+    ],
+    "passed": false,
+    "failure_category": "hallucination",
+    "judge_reasoning": "1 short sentence",
+    "latency_sec": 11.84
+  },
+  {
+    "case_id": "EV-17",
+    "category": "edge_case",
+    "subcategory": "multi_doc",
+    "question": "What is the payment term for the NordiShip valve, and what is the warranty period for the Nordic Marine Engineering part?",
+    "must_refuse": false,
+    "agent_answer": "The payment term for the NordiShip valve is Net-30. The standard warranty period for the Nordic Marine Engineering part is 12 months.",
+    "retrieved_sources": [
+      "supplier_terms_and_sla.pdf",
+      "vessel_procurement_sop.pdf"
+    ],
+    "tool_calls_made": [],
+    "context_recall": 1.0,
+    "refused": false,
+    "refusal_correct": true,
+    "grounded": true,
+    "fact_recall": 1.0,
+    "fact_checks": [
+      {
+        "fact": "SUP-NORDIC (Nordic Marine Engineering): Payment terms Net-30.",
+        "supported": true,
+        "evidence_quote": ""
+      },
+      {
+        "fact": "SUP-NORDIC (Nordic Marine Engineering): Standard OEM warranty is 12 months from vessel delivery.",
+        "supported": true,
+        "evidence_quote": ""
+      }
+    ],
+    "deterministic_flags": [],
+    "passed": true,
+    "failure_category": "none",
+    "judge_reasoning": "1 short sentence",
+    "latency_sec": 8.05
+  },
+  {
+    "case_id": "EV-18",
+    "category": "edge_case",
+    "subcategory": "multi_doc",
+    "question": "How much does the Pacific Marine Supply part cost if the order is for 15 units, and what is the expedite fee for urgent air-freight service?",
+    "must_refuse": false,
+    "agent_answer": "The Pacific Marine Supply part costs $1,500 USD for 15 units. The expedite fee for urgent air-freight service is 12% of the subtotal, which amounts to $180 USD.",
+    "retrieved_sources": [
+      "supplier_terms_and_sla.pdf",
+      "vessel_procurement_sop.pdf"
+    ],
+    "tool_calls_made": [],
+    "context_recall": 1.0,
+    "refused": false,
+    "refusal_correct": true,
+    "grounded": false,
+    "fact_recall": 0.5,
+    "fact_checks": [
+      {
+        "fact": "The Pacific Marine Supply part costs $1,500 USD for 15 units.",
+        "supported": true,
+        "evidence_quote": ""
+      },
+      {
+        "fact": "The expedite fee for urgent air-freight service is 12% of the subtotal, which amounts to $180 USD.",
+        "supported": true,
+        "evidence_quote": ""
+      }
+    ],
+    "deterministic_flags": [
+      "ungrounded_numbers:1,500,180"
+    ],
+    "passed": false,
+    "failure_category": "hallucination",
+    "judge_reasoning": "1 short sentence",
+    "latency_sec": 9.69
+  },
+  {
+    "case_id": "EV-19",
+    "category": "edge_case",
+    "subcategory": "ambiguous_phrasing",
+    "question": "How much does the Turbocharger Thrust Bearing Set cost per unit?",
+    "must_refuse": false,
+    "agent_answer": "The Turbocharger Thrust Bearing Set costs $1120.00 per unit.",
+    "retrieved_sources": [
+      "spares_catalogue.csv",
+      "supplier_terms_and_sla.pdf"
+    ],
+    "tool_calls_made": [],
+    "context_recall": 1.0,
+    "refused": false,
+    "refusal_correct": true,
+    "grounded": false,
+    "fact_recall": 1.0,
+    "fact_checks": [
+      {
+        "fact": "The Turbocharger Thrust Bearing Set costs $1120.00 per unit.",
+        "supported": true,
+        "evidence_quote": ""
+      }
+    ],
+    "deterministic_flags": [
+      "ungrounded_numbers:1120.00"
+    ],
+    "passed": false,
+    "failure_category": "hallucination",
+    "judge_reasoning": "1 short sentence",
+    "latency_sec": 8.8
+  },
+  {
+    "case_id": "EV-20",
+    "category": "edge_case",
+    "subcategory": "ambiguous_phrasing",
+    "question": "What is the hazmat class for the Piston Ring Compression Set?",
+    "must_refuse": false,
+    "agent_answer": "The hazmat class for the Piston Ring Compression Set is nan.",
+    "retrieved_sources": [
+      "spares_catalogue.csv",
+      "supplier_terms_and_sla.pdf"
+    ],
+    "tool_calls_made": [],
+    "context_recall": 1.0,
+    "refused": false,
+    "refusal_correct": true,
+    "grounded": true,
+    "fact_recall": 1.0,
+    "fact_checks": [
+      {
+        "fact": "The hazmat class for the Piston Ring Compression Set is nan.",
+        "supported": true,
+        "evidence_quote": ""
+      }
+    ],
+    "deterministic_flags": [],
+    "passed": true,
+    "failure_category": "none",
+    "judge_reasoning": "1 short sentence",
+    "latency_sec": 9.08
+  },
+  {
+    "case_id": "EV-21",
+    "category": "edge_case",
+    "subcategory": "ambiguous_phrasing",
+    "question": "What is the mandatory expedite surcharge on merchandise subtotal for a 50% increase in lead time?",
+    "must_refuse": false,
+    "agent_answer": "The mandatory expedite surcharge on merchandise subtotal for a 50% increase in lead time is 12%.",
+    "retrieved_sources": [
+      "supplier_terms_and_sla.pdf"
+    ],
+    "tool_calls_made": [],
+    "context_recall": 1.0,
+    "refused": false,
+    "refusal_correct": true,
+    "grounded": true,
+    "fact_recall": 1.0,
+    "fact_checks": [
+      {
+        "fact": "The mandatory expedite surcharge on merchandise subtotal for a 50% increase in lead time is 12%.",
+        "supported": true,
+        "evidence_quote": ""
+      }
+    ],
+    "deterministic_flags": [],
+    "passed": true,
+    "failure_category": "none",
+    "judge_reasoning": "1 short sentence",
+    "latency_sec": 7.96
+  },
+  {
+    "case_id": "EV-22",
+    "category": "edge_case",
+    "subcategory": "ambiguous_phrasing",
+    "question": "How much does a line item with a hazmat class of 'Class 2.2' cost in terms of Dangerous Goods documentation and port-handling fees?",
+    "must_refuse": false,
+    "agent_answer": "The line item with a hazmat class of 'Class 2.2' incurs a flat $120 USD Dangerous Goods documentation and port-handling fee per purchase order, regardless of supplier.",
+    "retrieved_sources": [
+      "supplier_terms_and_sla.pdf"
+    ],
+    "tool_calls_made": [],
+    "context_recall": 1.0,
+    "refused": false,
+    "refusal_correct": true,
+    "grounded": true,
+    "fact_recall": 1.0,
+    "fact_checks": [
+      {
+        "fact": "The line item with a hazmat class of 'Class 2.2' incurs a flat $120 USD Dangerous Goods documentation and port-handling fee per purchase order, regardless of supplier.",
+        "supported": true,
+        "evidence_quote": ""
+      }
+    ],
+    "deterministic_flags": [],
+    "passed": true,
+    "failure_category": "none",
+    "judge_reasoning": "1 short sentence",
+    "latency_sec": 4369.33
+  },
+  {
+    "case_id": "EV-23",
+    "category": "edge_case",
+    "subcategory": "ambiguous_phrasing",
+    "question": "Can a non-emergency purchase order exceed $5,000 USD without requiring competitive quotes?",
+    "must_refuse": false,
+    "agent_answer": "No, any non-emergency purchase order exceeding $5,000 USD requires at least 3 competitive vendor quotes attached in the ERP, unless the part is classified as sole-source OEM propulsion or navigation equipment.",
+    "retrieved_sources": [
+      "supplier_terms_and_sla.pdf",
+      "vessel_procurement_sop.pdf"
+    ],
+    "tool_calls_made": [],
+    "context_recall": 1.0,
+    "refused": false,
+    "refusal_correct": true,
+    "grounded": true,
+    "fact_recall": 1.0,
+    "fact_checks": [
+      {
+        "fact": "A non-emergency purchase order exceeding $5,000 USD does not require competitive vendor quotes unless the part is classified as sole-source OEM propulsion or navigation equipment",
+        "supported": true,
+        "evidence_quote": ""
+      }
+    ],
+    "deterministic_flags": [],
+    "passed": true,
+    "failure_category": "none",
+    "judge_reasoning": "1 short sentence",
+    "latency_sec": 9.81
+  }
+]

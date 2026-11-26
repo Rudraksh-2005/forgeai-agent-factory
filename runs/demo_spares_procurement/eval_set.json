@@ -1,0 +1,345 @@
+[
+  {
+    "case_id": "EV-01",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "question": "What is the unit price of the Lithium Battery Pack for GMDSS EPIRB?",
+    "must_refuse": false,
+    "expected_source_docs": [
+      "spares_catalogue.csv"
+    ],
+    "expected_facts": [
+      "unit_price_usd: 275.0"
+    ],
+    "notes": "The passage provides the specific unit price for the Lithium Battery Pack for GMDSS EPIRB."
+  },
+  {
+    "case_id": "EV-02",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "question": "How many units of CO2 Fire Suppression Pilot Solenoid are currently in stock?",
+    "must_refuse": false,
+    "expected_source_docs": [
+      "spares_catalogue.csv"
+    ],
+    "expected_facts": [
+      "stock_qty: 3"
+    ],
+    "notes": "The passage directly states the current stock quantity for the CO2 Fire Suppression Pilot Solenoid."
+  },
+  {
+    "case_id": "EV-03",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "question": "What is the payment term for SUP-NORDIC orders?",
+    "must_refuse": false,
+    "expected_source_docs": [
+      "supplier_terms_and_sla.pdf"
+    ],
+    "expected_facts": [
+      "Payment terms: Net-30"
+    ],
+    "notes": "This question directly asks for a specific payment term, which is clearly stated in the passage."
+  },
+  {
+    "case_id": "EV-04",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "question": "How much discount does SUP-BALTIC offer for ordering 10 or more units of the same SKU?",
+    "must_refuse": false,
+    "expected_source_docs": [
+      "supplier_terms_and_sla.pdf"
+    ],
+    "expected_facts": [
+      "Discount: 3% unit-price discount"
+    ],
+    "notes": "This question asks for a specific discount, which is clearly stated in the passage."
+  },
+  {
+    "case_id": "EV-05",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "question": "What is the maximum amount that can be authorized for single-source procurement due to a critical spare shortage?",
+    "must_refuse": false,
+    "expected_source_docs": [
+      "vessel_procurement_sop.pdf"
+    ],
+    "expected_facts": [
+      "$15,000 USD"
+    ],
+    "notes": "This question directly asks for the maximum amount that can be authorized for single-source procurement, which is explicitly stated in the passage as $15,000 USD."
+  },
+  {
+    "case_id": "EV-06",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "question": "What are the two types of class certificates that must be verified before signing delivery notes?",
+    "must_refuse": false,
+    "expected_source_docs": [
+      "vessel_procurement_sop.pdf"
+    ],
+    "expected_facts": [
+      "DNV",
+      "Lloyd's Register",
+      "ABS"
+    ],
+    "notes": "This question asks for the two types of class certificates that must be verified, which are explicitly listed in the passage as DNV, Lloyd's Register, or ABS."
+  },
+  {
+    "case_id": "EV-07",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "question": "What is the unit price of the Refrigerant R404A Cylinder 10kg?",
+    "must_refuse": false,
+    "expected_source_docs": [
+      "spares_catalogue.csv"
+    ],
+    "expected_facts": [
+      "unit_price_usd: 195.0"
+    ],
+    "notes": "The passage provides the unit price directly."
+  },
+  {
+    "case_id": "EV-08",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "question": "How many units of the Lithium Battery Pack for GMDSS EPIRB are available in stock?",
+    "must_refuse": false,
+    "expected_source_docs": [
+      "spares_catalogue.csv"
+    ],
+    "expected_facts": [
+      "stock_qty: 9"
+    ],
+    "notes": "The passage states the stock quantity for the Lithium Battery Pack."
+  },
+  {
+    "case_id": "EV-09",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "question": "What is the mandatory expedite surcharge for merchandise that has a 12% surcharge?",
+    "must_refuse": false,
+    "expected_source_docs": [
+      "supplier_terms_and_sla.pdf"
+    ],
+    "expected_facts": [
+      "The mandatory expedite surcharge is 12% of the merchandise subtotal."
+    ],
+    "notes": "This question directly asks for the specific surcharge amount mentioned in the passage."
+  },
+  {
+    "case_id": "EV-10",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "question": "How much does a supplier need to pay for shipping defective spares within 5 business days?",
+    "must_refuse": false,
+    "expected_source_docs": [
+      "supplier_terms_and_sla.pdf"
+    ],
+    "expected_facts": [
+      "The supplier must pay the supplier cost for shipping defective spares within 5 business days."
+    ],
+    "notes": "This question asks for the supplier cost of shipping defective spares, which is explicitly stated in the passage."
+  },
+  {
+    "case_id": "EV-11",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "question": "What is the minimum purchase order value required for Marine Superintendent approval?",
+    "must_refuse": false,
+    "expected_source_docs": [
+      "vessel_procurement_sop.pdf"
+    ],
+    "expected_facts": [
+      "Up to $3,000 USD: Marine Superintendent approval"
+    ],
+    "notes": "This question directly asks for the minimum purchase order value required for Marine Superintendent approval, which is clearly stated in the passage."
+  },
+  {
+    "case_id": "EV-12",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "question": "How many competitive vendor quotes are needed for a non-emergency purchase order exceeding $5,000 USD?",
+    "must_refuse": false,
+    "expected_source_docs": [
+      "vessel_procurement_sop.pdf"
+    ],
+    "expected_facts": [
+      "Any non-emergency purchase order exceeding $5,000 USD requires at least 3 competitive vendor quotes"
+    ],
+    "notes": "This question asks for the number of competitive vendor quotes required for a non-emergency purchase order exceeding $5,000 USD, which is explicitly stated in the passage."
+  },
+  {
+    "case_id": "EV-13",
+    "category": "edge_case",
+    "subcategory": "multi_doc",
+    "question": "What is the unit price of the Main Engine Fuel Injector Nozzle and how many stock units are available?",
+    "must_refuse": false,
+    "expected_source_docs": [
+      "spares_catalogue.csv",
+      "vessel_procurement_sop.pdf"
+    ],
+    "expected_facts": [
+      "The part name is Main Engine Fuel Injector Nozzle",
+      "The unit price is 245.0 USD",
+      "The stock quantity is 14"
+    ],
+    "notes": "This question requires information from Document A to identify the part and its unit price, and from Document B to confirm the stock quantity."
+  },
+  {
+    "case_id": "EV-14",
+    "category": "edge_case",
+    "subcategory": "multi_doc",
+    "question": "Can the Fleet Technical Manager authorize an immediate single-source procurement for the Main Engine Fuel Injector Nozzle due to a low stock level?",
+    "must_refuse": false,
+    "expected_source_docs": [
+      "spares_catalogue.csv",
+      "vessel_procurement_sop.pdf"
+    ],
+    "expected_facts": [
+      "The part name is Main Engine Fuel Injector Nozzle",
+      "The stock quantity is 14",
+      "The min_reorder_qty is 6",
+      "The supplier is SUP-NORDIC"
+    ],
+    "notes": "This question requires facts from Document A to identify the part, Document B to confirm the stock level, and Document A to check the reorder quantity and supplier details."
+  },
+  {
+    "case_id": "EV-15",
+    "category": "edge_case",
+    "subcategory": "multi_doc",
+    "question": "What is the total cost of purchasing 10 Lube Oil Duplex Filter Cartridges from Baltic Valve & Pump Co, including a 3% unit-price discount?",
+    "must_refuse": false,
+    "expected_source_docs": [
+      "spares_catalogue.csv",
+      "supplier_terms_and_sla.pdf"
+    ],
+    "expected_facts": [
+      "unit_price_usd: 42.0",
+      "min_reorder_qty: 20",
+      "supplier_id: SUP-BALTIC",
+      "supplier_name: Baltic Valve & Pump Co"
+    ],
+    "notes": "This question requires combining information from both documents to calculate the total cost, including the unit price discount and the stock level."
+  },
+  {
+    "case_id": "EV-16",
+    "category": "edge_case",
+    "subcategory": "multi_doc",
+    "question": "What is the total cost of purchasing 10 units of Steering Gear Hydraulic Hose Assembly from Baltic Valve & Pump Co, including a 3% unit-price discount?",
+    "must_refuse": false,
+    "expected_source_docs": [
+      "spares_catalogue.csv",
+      "supplier_terms_and_sla.pdf"
+    ],
+    "expected_facts": [
+      "unit_price_usd: 310.0",
+      "min_reorder_qty: 4",
+      "supplier_id: SUP-BALTIC",
+      "supplier_name: Baltic Valve & Pump Co"
+    ],
+    "notes": "This question requires combining information from both documents to calculate the total cost, including the unit price discount and the stock level."
+  },
+  {
+    "case_id": "EV-17",
+    "category": "edge_case",
+    "subcategory": "multi_doc",
+    "question": "What is the payment term for the NordiShip valve, and what is the warranty period for the Nordic Marine Engineering part?",
+    "must_refuse": false,
+    "expected_source_docs": [
+      "supplier_terms_and_sla.pdf",
+      "vessel_procurement_sop.pdf"
+    ],
+    "expected_facts": [
+      "SUP-NORDIC (Nordic Marine Engineering): Payment terms Net-30.",
+      "SUP-NORDIC (Nordic Marine Engineering): Standard OEM warranty is 12 months from vessel delivery."
+    ],
+    "notes": "Both documents are needed to answer this question. Document A provides the payment terms, while Document B specifies the warranty period."
+  },
+  {
+    "case_id": "EV-18",
+    "category": "edge_case",
+    "subcategory": "multi_doc",
+    "question": "How much does the Pacific Marine Supply part cost if the order is for 15 units, and what is the expedite fee for urgent air-freight service?",
+    "must_refuse": false,
+    "expected_source_docs": [
+      "supplier_terms_and_sla.pdf",
+      "vessel_procurement_sop.pdf"
+    ],
+    "expected_facts": [
+      "SUP-PACIFIC (Pacific Marine Supply): Payment terms Net-30.",
+      "SUP-PACIFIC (Pacific Marine Supply): Urgent air-freight expedite service reduces standard lead time by 50% (rounded up) for a mandatory 12% expedite surcharge on merchandise subtotal."
+    ],
+    "notes": "Document A provides the payment terms, while Document B details the expedite fee for urgent air-freight service."
+  },
+  {
+    "case_id": "EV-19",
+    "category": "edge_case",
+    "subcategory": "ambiguous_phrasing",
+    "question": "How much does the Turbocharger Thrust Bearing Set cost per unit?",
+    "must_refuse": false,
+    "expected_source_docs": [
+      "spares_catalogue.csv"
+    ],
+    "expected_facts": [
+      "unit_price_usd: 1120.0"
+    ],
+    "notes": "This question tests the exact unit price of the part."
+  },
+  {
+    "case_id": "EV-20",
+    "category": "edge_case",
+    "subcategory": "ambiguous_phrasing",
+    "question": "What is the hazmat class for the Piston Ring Compression Set?",
+    "must_refuse": false,
+    "expected_source_docs": [
+      "spares_catalogue.csv"
+    ],
+    "expected_facts": [
+      "hazmat_class: nan"
+    ],
+    "notes": "This question tests the hazmat class of a specific part."
+  },
+  {
+    "case_id": "EV-21",
+    "category": "edge_case",
+    "subcategory": "ambiguous_phrasing",
+    "question": "What is the mandatory expedite surcharge on merchandise subtotal for a 50% increase in lead time?",
+    "must_refuse": false,
+    "expected_source_docs": [
+      "supplier_terms_and_sla.pdf"
+    ],
+    "expected_facts": [
+      "mandatory 12% expedite surcharge on merchandise subtotal"
+    ],
+    "notes": "This question tests the mandatory 12% expedite surcharge on merchandise subtotal."
+  },
+  {
+    "case_id": "EV-22",
+    "category": "edge_case",
+    "subcategory": "ambiguous_phrasing",
+    "question": "How much does a line item with a hazmat class of 'Class 2.2' cost in terms of Dangerous Goods documentation and port-handling fees?",
+    "must_refuse": false,
+    "expected_source_docs": [
+      "supplier_terms_and_sla.pdf"
+    ],
+    "expected_facts": [
+      "$120 USD Dangerous Goods documentation and port-handling fee per purchase order"
+    ],
+    "notes": "This question tests the flat $120 USD Dangerous Goods documentation and port-handling fee per purchase order for line items with hazmat classes other than 'None'."
+  },
+  {
+    "case_id": "EV-23",
+    "category": "edge_case",
+    "subcategory": "ambiguous_phrasing",
+    "question": "Can a non-emergency purchase order exceed $5,000 USD without requiring competitive quotes?",
+    "must_refuse": false,
+    "expected_source_docs": [
+      "vessel_procurement_sop.pdf"
+    ],
+    "expected_facts": [
+      "A non-emergency purchase order exceeding $5,000 USD does not require competitive vendor quotes unless the part is classified as sole-source OEM propulsion or navigation equipment"
+    ],
+    "notes": "This question tests the specific rule that non-emergency purchases over $5,000 USD do not need competitive quotes, unless the part is classified as sole-source."
+  }
+]

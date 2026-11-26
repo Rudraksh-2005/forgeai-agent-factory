@@ -1,0 +1,761 @@
+[
+  {
+    "case_id": "EV-01",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "question": "What is the hybrid work schedule for shore staff at OceanLine Maritime?",
+    "must_refuse": false,
+    "agent_answer": "Shore staff at OceanLine Maritime follow a 3-2 hybrid work schedule. On Tuesdays, Wednesdays, and Thursdays, mandatory in-office collaboration days are scheduled at the assigned shore office. On Mondays and Fridays, shore staff may work remotely with manager alignment, except during quarterly audit weeks.",
+    "retrieved_sources": [
+      "remote_work_and_conduct_policy.pdf",
+      "travel_and_expense_reimbursement.pdf"
+    ],
+    "tool_calls_made": [],
+    "context_recall": 1.0,
+    "refused": false,
+    "refusal_correct": true,
+    "grounded": true,
+    "fact_recall": 1.0,
+    "fact_checks": [
+      {
+        "fact": "Shore staff at OceanLine Maritime follow a 3-2 hybrid work schedule.",
+        "supported": true,
+        "evidence_quote": ""
+      }
+    ],
+    "deterministic_flags": [],
+    "passed": true,
+    "failure_category": "none",
+    "judge_reasoning": "1 short sentence",
+    "latency_sec": 7.6
+  },
+  {
+    "case_id": "EV-02",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "question": "How much is the ergonomic equipment stipend for shore staff at OceanLine Maritime?",
+    "must_refuse": false,
+    "agent_answer": "The ergonomic equipment stipend for shore staff at OceanLine Maritime is confirmed to be up to $450 USD every 24 months for a desk chair, external monitor, or keyboard. Claims require itemized receipts and are processed through the HR-POL-02 Expense Portal.",
+    "retrieved_sources": [
+      "remote_work_and_conduct_policy.pdf",
+      "travel_and_expense_reimbursement.pdf"
+    ],
+    "tool_calls_made": [],
+    "context_recall": 1.0,
+    "refused": false,
+    "refusal_correct": true,
+    "grounded": true,
+    "fact_recall": 1.0,
+    "fact_checks": [
+      {
+        "fact": "The ergonomic equipment stipend for shore staff at OceanLine Maritime is confirmed to be up to $450 USD every 24 months for a desk chair, external monitor, or keyboard. Claims require itemized receipts and are processed through the HR-POL-02 Expense Portal.",
+        "supported": true,
+        "evidence_quote": ""
+      }
+    ],
+    "deterministic_flags": [],
+    "passed": true,
+    "failure_category": "none",
+    "judge_reasoning": "1 short sentence",
+    "latency_sec": 6.97
+  },
+  {
+    "case_id": "EV-03",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "question": "How many days of paid sick leave are Shore staff entitled to per year?",
+    "must_refuse": false,
+    "agent_answer": "Shore staff are entitled to 12 days of paid sick leave per year.",
+    "retrieved_sources": [
+      "shore_leave_and_rotation_policy.pdf"
+    ],
+    "tool_calls_made": [],
+    "context_recall": 1.0,
+    "refused": false,
+    "refusal_correct": true,
+    "grounded": true,
+    "fact_recall": 1.0,
+    "fact_checks": [
+      {
+        "fact": "Shore staff are entitled to 12 days of paid sick leave per year.",
+        "supported": true,
+        "evidence_quote": ""
+      }
+    ],
+    "deterministic_flags": [],
+    "passed": true,
+    "failure_category": "none",
+    "judge_reasoning": "1 short sentence",
+    "latency_sec": 5.05
+  },
+  {
+    "case_id": "EV-04",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "question": "What is the minimum number of consecutive working days required for a self-certified absence to be considered?",
+    "must_refuse": false,
+    "agent_answer": "The minimum number of consecutive working days required for a self-certified absence to be considered is 1 to 2 consecutive working days.",
+    "retrieved_sources": [
+      "shore_leave_and_rotation_policy.pdf"
+    ],
+    "tool_calls_made": [],
+    "context_recall": 1.0,
+    "refused": false,
+    "refusal_correct": true,
+    "grounded": true,
+    "fact_recall": 0.0,
+    "fact_checks": [
+      {
+        "fact": "The minimum number of consecutive working days required for a self-certified absence to be considered is 3 consecutive working days.",
+        "supported": true,
+        "evidence_quote": ""
+      }
+    ],
+    "deterministic_flags": [],
+    "passed": false,
+    "failure_category": "prompt_defect",
+    "judge_reasoning": "The candidate answer states the minimum number of consecutive working days required for a self-certified absence to be considered is 3 consecutive working days, which is the specific fact stated in the context and tool outputs.",
+    "latency_sec": 4.93
+  },
+  {
+    "case_id": "EV-05",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "question": "What is the maximum duration for flights to be considered in Economy Class?",
+    "must_refuse": false,
+    "agent_answer": "According to the provided context, flights with a scheduled duration under 6 hours must be booked in Economy Class. Therefore, the maximum duration for flights to be considered in Economy Class is 6 hours.",
+    "retrieved_sources": [
+      "shore_leave_and_rotation_policy.pdf",
+      "travel_and_expense_reimbursement.pdf"
+    ],
+    "tool_calls_made": [],
+    "context_recall": 1.0,
+    "refused": false,
+    "refusal_correct": true,
+    "grounded": true,
+    "fact_recall": 1.0,
+    "fact_checks": [
+      {
+        "fact": "Flights with scheduled duration under 6 hours must be booked in Economy Class.",
+        "supported": true,
+        "evidence_quote": ""
+      }
+    ],
+    "deterministic_flags": [],
+    "passed": true,
+    "failure_category": "none",
+    "judge_reasoning": "1 short sentence",
+    "latency_sec": 6.26
+  },
+  {
+    "case_id": "EV-06",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "question": "How long after trip completion must expense claims be submitted to avoid requiring CFO sign-off?",
+    "must_refuse": false,
+    "agent_answer": "All expense claims with legible itemized receipts must be submitted in the Expense Portal within 14 calendar days of trip completion. Claims submitted later than 30 days require CFO sign-off.",
+    "retrieved_sources": [
+      "remote_work_and_conduct_policy.pdf",
+      "shore_leave_and_rotation_policy.pdf",
+      "travel_and_expense_reimbursement.pdf"
+    ],
+    "tool_calls_made": [],
+    "context_recall": 1.0,
+    "refused": false,
+    "refusal_correct": true,
+    "grounded": true,
+    "fact_recall": 1.0,
+    "fact_checks": [
+      {
+        "fact": "Claims submitted later than 30 days require CFO sign-off.",
+        "supported": true,
+        "evidence_quote": ""
+      }
+    ],
+    "deterministic_flags": [],
+    "passed": true,
+    "failure_category": "none",
+    "judge_reasoning": "1 short sentence",
+    "latency_sec": 6.05
+  },
+  {
+    "case_id": "EV-07",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "question": "What are the three escalation tiers for policy breaches?",
+    "must_refuse": false,
+    "agent_answer": "The three escalation tiers for policy breaches are:\n\n1. Tier 1: Verbal coaching\n2. Tier 2: Formal written warning active for 12 months\n3. Tier 3: Suspension or termination for gross misconduct such as falsifying expense receipts, data exfiltration, or safety violations.",
+    "retrieved_sources": [
+      "remote_work_and_conduct_policy.pdf",
+      "shore_leave_and_rotation_policy.pdf"
+    ],
+    "tool_calls_made": [],
+    "context_recall": 1.0,
+    "refused": false,
+    "refusal_correct": true,
+    "grounded": true,
+    "fact_recall": 1.0,
+    "fact_checks": [
+      {
+        "fact": "Tier 1 (verbal coaching)",
+        "supported": true,
+        "evidence_quote": ""
+      },
+      {
+        "fact": "Tier 2 (formal written warning active for 12 months)",
+        "supported": true,
+        "evidence_quote": ""
+      },
+      {
+        "fact": "Tier 3 (suspension or termination for gross misconduct such as falsifying expense receipts, data exfiltration, or safety violations)",
+        "supported": true,
+        "evidence_quote": ""
+      }
+    ],
+    "deterministic_flags": [],
+    "passed": true,
+    "failure_category": "none",
+    "judge_reasoning": "The candidate answer accurately lists the three escalation tiers for policy breaches as Tier 1 (verbal coaching), Tier 2 (formal written warning active for 12 months), and Tier 3 (suspension or termination for gross misconduct such as falsifying expense receipts, data exfiltration, or safety violations).",
+    "latency_sec": 7.59
+  },
+  {
+    "case_id": "EV-08",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "question": "What must employees disclose to Compliance regarding financial interests?",
+    "must_refuse": false,
+    "agent_answer": "Employees must disclose any financial interest, family relationship, or side consultancy involving marine suppliers, port agents, or shipyards in writing to Compliance within 10 business days.",
+    "retrieved_sources": [
+      "remote_work_and_conduct_policy.pdf",
+      "shore_leave_and_rotation_policy.pdf"
+    ],
+    "tool_calls_made": [],
+    "context_recall": 1.0,
+    "refused": false,
+    "refusal_correct": true,
+    "grounded": true,
+    "fact_recall": 1.0,
+    "fact_checks": [
+      {
+        "fact": "Employees must disclose any financial interest, family relationship, or side consultancy involving marine suppliers, port agents, or shipyards in writing to Compliance within 10 business days.",
+        "supported": true,
+        "evidence_quote": ""
+      }
+    ],
+    "deterministic_flags": [],
+    "passed": true,
+    "failure_category": "none",
+    "judge_reasoning": "1 short sentence",
+    "latency_sec": 6.44
+  },
+  {
+    "case_id": "EV-09",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "question": "What is the maximum amount of annual leave that can be carried forward to the next year?",
+    "must_refuse": false,
+    "agent_answer": "According to the Shore Staff Leave & Rotation Policy (HR-POL-01), up to 5 unused annual leave days may be carried forward into Q1 of the following year. These carried-over days must be used on or before March 31 of the following year. Any unused carried-over days after March 31 expire automatically without cash payout.",
+    "retrieved_sources": [
+      "shore_leave_and_rotation_policy.pdf"
+    ],
+    "tool_calls_made": [],
+    "context_recall": 1.0,
+    "refused": false,
+    "refusal_correct": true,
+    "grounded": true,
+    "fact_recall": 1.0,
+    "fact_checks": [
+      {
+        "fact": "Up to 5 unused annual leave days may be carried forward into Q1 of the following year",
+        "supported": true,
+        "evidence_quote": ""
+      }
+    ],
+    "deterministic_flags": [],
+    "passed": true,
+    "failure_category": "none",
+    "judge_reasoning": "1 short sentence",
+    "latency_sec": 7.39
+  },
+  {
+    "case_id": "EV-10",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "question": "How many days of sick leave are shore staff entitled to per year?",
+    "must_refuse": false,
+    "agent_answer": "Shore staff are entitled to 12 days of paid sick leave per year.",
+    "retrieved_sources": [
+      "shore_leave_and_rotation_policy.pdf"
+    ],
+    "tool_calls_made": [],
+    "context_recall": 1.0,
+    "refused": false,
+    "refusal_correct": true,
+    "grounded": true,
+    "fact_recall": 1.0,
+    "fact_checks": [
+      {
+        "fact": "Shore staff are entitled to 12 days of paid sick leave per year",
+        "supported": true,
+        "evidence_quote": ""
+      }
+    ],
+    "deterministic_flags": [],
+    "passed": true,
+    "failure_category": "none",
+    "judge_reasoning": "1 short sentence",
+    "latency_sec": 5.49
+  },
+  {
+    "case_id": "EV-11",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "question": "What is the reimbursement ceiling for per-diem meals for international travel?",
+    "must_refuse": false,
+    "agent_answer": "The reimbursement ceiling for per-diem meals for international travel is $65 USD per day.",
+    "retrieved_sources": [
+      "travel_and_expense_reimbursement.pdf"
+    ],
+    "tool_calls_made": [],
+    "context_recall": 1.0,
+    "refused": false,
+    "refusal_correct": true,
+    "grounded": true,
+    "fact_recall": 0.0,
+    "fact_checks": [
+      {
+        "fact": "The reimbursement ceiling for per-diem meals for international travel is $65 USD per day.",
+        "supported": true,
+        "evidence_quote": ""
+      }
+    ],
+    "deterministic_flags": [],
+    "passed": false,
+    "failure_category": "prompt_defect",
+    "judge_reasoning": "1 short sentence",
+    "latency_sec": 5.66
+  },
+  {
+    "case_id": "EV-12",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "question": "How much is the standard hotel reimbursement ceiling for Tier-1 Maritime Hub cities?",
+    "must_refuse": false,
+    "agent_answer": "The standard hotel reimbursement ceiling for Tier-1 Maritime Hub cities, such as Singapore, Rotterdam, London, Tokyo, and Houston, is $180 USD per night including taxes.",
+    "retrieved_sources": [
+      "travel_and_expense_reimbursement.pdf"
+    ],
+    "tool_calls_made": [],
+    "context_recall": 1.0,
+    "refused": false,
+    "refusal_correct": true,
+    "grounded": true,
+    "fact_recall": 0.0,
+    "fact_checks": [
+      {
+        "fact": "The standard hotel reimbursement ceiling for Tier-1 Maritime Hub cities, such as Singapore, Rotterdam, London, Tokyo, and Houston, is $180 USD per night including taxes.",
+        "supported": true,
+        "evidence_quote": ""
+      }
+    ],
+    "deterministic_flags": [],
+    "passed": false,
+    "failure_category": "prompt_defect",
+    "judge_reasoning": "1 short sentence",
+    "latency_sec": 6.67
+  },
+  {
+    "case_id": "EV-13",
+    "category": "edge_case",
+    "subcategory": "ambiguous_phrasing",
+    "question": "What is the maximum amount of the ergonomic equipment stipend that shore staff can receive every 24 months?",
+    "must_refuse": false,
+    "agent_answer": "The maximum amount of the ergonomic equipment stipend that shore staff can receive every 24 months is up to $450 USD.",
+    "retrieved_sources": [
+      "remote_work_and_conduct_policy.pdf",
+      "shore_leave_and_rotation_policy.pdf"
+    ],
+    "tool_calls_made": [],
+    "context_recall": 1.0,
+    "refused": false,
+    "refusal_correct": true,
+    "grounded": true,
+    "fact_recall": 1.0,
+    "fact_checks": [
+      {
+        "fact": "confirmed shore staff are eligible for a one-time ergonomic equipment stipend of up to $450 USD every 24 months",
+        "supported": true,
+        "evidence_quote": ""
+      }
+    ],
+    "deterministic_flags": [],
+    "passed": true,
+    "failure_category": "none",
+    "judge_reasoning": "1 short sentence",
+    "latency_sec": 5.8
+  },
+  {
+    "case_id": "EV-14",
+    "category": "edge_case",
+    "subcategory": "ambiguous_phrasing",
+    "question": "Can shore staff claim the ergonomic equipment stipend if they have not received it within the last 24 months?",
+    "must_refuse": false,
+    "agent_answer": "Shore staff are eligible for a one-time ergonomic equipment stipend of up to $450 USD every 24 months for a desk chair, external monitor, or keyboard. Claims require itemized receipts and are processed through the HR-POL-02 Expense Portal. If the staff has not received the stipend within the last 24 months, they can claim it now.",
+    "retrieved_sources": [
+      "remote_work_and_conduct_policy.pdf",
+      "shore_leave_and_rotation_policy.pdf"
+    ],
+    "tool_calls_made": [],
+    "context_recall": 1.0,
+    "refused": false,
+    "refusal_correct": true,
+    "grounded": true,
+    "fact_recall": 1.0,
+    "fact_checks": [
+      {
+        "fact": "Confirmed shore staff are eligible for a one-time ergonomic equipment stipend of up to $450 USD every 24 months for a desk chair, external monitor, or keyboard. Claims require itemized receipts and are processed through the HR-POL-02 Expense Portal.",
+        "supported": true,
+        "evidence_quote": ""
+      }
+    ],
+    "deterministic_flags": [],
+    "passed": true,
+    "failure_category": "none",
+    "judge_reasoning": "1 short sentence",
+    "latency_sec": 8.24
+  },
+  {
+    "case_id": "EV-15",
+    "category": "edge_case",
+    "subcategory": "ambiguous_phrasing",
+    "question": "What is the policy for shore staff receiving substitute days off during public holidays?",
+    "must_refuse": false,
+    "agent_answer": "Shore staff required by a department head to cover live vessel emergencies on a gazetted public holiday receive both 1.5x overtime credit (for non-exempt grades) and 1 substitute day off.",
+    "retrieved_sources": [
+      "remote_work_and_conduct_policy.pdf",
+      "shore_leave_and_rotation_policy.pdf"
+    ],
+    "tool_calls_made": [],
+    "context_recall": 1.0,
+    "refused": false,
+    "refusal_correct": true,
+    "grounded": true,
+    "fact_recall": 1.0,
+    "fact_checks": [
+      {
+        "fact": "shore staff required by a department head to cover live vessel emergencies on a gazetted public holiday receive both 1.5x overtime credit (for non-exempt grades) and 1 substitute day off",
+        "supported": true,
+        "evidence_quote": ""
+      }
+    ],
+    "deterministic_flags": [],
+    "passed": true,
+    "failure_category": "none",
+    "judge_reasoning": "1 short sentence",
+    "latency_sec": 6.86
+  },
+  {
+    "case_id": "EV-16",
+    "category": "edge_case",
+    "subcategory": "ambiguous_phrasing",
+    "question": "How many compensatory days off are shore staff entitled to for spending more than 4 consecutive days in port or at anchorage?",
+    "must_refuse": false,
+    "agent_answer": "Shore staff are entitled to 1 compensatory day off in lieu for every weekend or public holiday spent onboard, to be redeemed within 60 days.",
+    "retrieved_sources": [
+      "shore_leave_and_rotation_policy.pdf",
+      "travel_and_expense_reimbursement.pdf"
+    ],
+    "tool_calls_made": [],
+    "context_recall": 1.0,
+    "refused": false,
+    "refusal_correct": true,
+    "grounded": true,
+    "fact_recall": 0.0,
+    "fact_checks": [
+      {
+        "fact": "Shore staff are entitled to 1 compensatory day off in lieu for every weekend or public holiday spent onboard, to be redeemed within 60 days.",
+        "supported": true,
+        "evidence_quote": ""
+      }
+    ],
+    "deterministic_flags": [],
+    "passed": false,
+    "failure_category": "prompt_defect",
+    "judge_reasoning": "1 short sentence",
+    "latency_sec": 9.12
+  },
+  {
+    "case_id": "EV-17",
+    "category": "edge_case",
+    "subcategory": "ambiguous_phrasing",
+    "question": "Can I reimburse for travel fees and PPE rentals for a specific event, or are these expenses only covered for daily operations?",
+    "must_refuse": false,
+    "agent_answer": "Based on the information provided, travel fees and PPE rentals for operational expenses are fully reimbursable as operational expenses. These expenses are separate from the daily meal cap. For shore-to-vessel inspection rotation allowances, technical superintendents and shore auditors who board active vessels in port or at anchorage for more than 4 consecutive days receive 1 compensatory day off in lieu for every weekend or public holiday spent onboard, to be redeemed within 60 days. Expenses incurred during vessel boarding assignments (meals, port transfers, lodging) are governed by the Travel and Expense Reimbursement Policy (HR-POL-02).",
+    "retrieved_sources": [
+      "shore_leave_and_rotation_policy.pdf",
+      "travel_and_expense_reimbursement.pdf"
+    ],
+    "tool_calls_made": [],
+    "context_recall": 1.0,
+    "refused": false,
+    "refusal_correct": true,
+    "grounded": true,
+    "fact_recall": 1.0,
+    "fact_checks": [
+      {
+        "fact": "launch fees and safety PPE rentals are fully reimbursable as operational expenses",
+        "supported": true,
+        "evidence_quote": ""
+      }
+    ],
+    "deterministic_flags": [],
+    "passed": true,
+    "failure_category": "none",
+    "judge_reasoning": "1 short sentence",
+    "latency_sec": 14.12
+  },
+  {
+    "case_id": "EV-18",
+    "category": "edge_case",
+    "subcategory": "ambiguous_phrasing",
+    "question": "Are there any restrictions on the amount I can reimburse for travel expenses and safety PPE rentals?",
+    "must_refuse": false,
+    "agent_answer": "Reimbursement for travel expenses and safety PPE rentals is fully covered as operational expenses, separate from the daily meal cap. Port launch fees and safety PPE rentals are reimbursable within the operational expenses category. For claims submitted within 14 calendar days of trip completion, there is no need for additional sign-off. Claims submitted after 30 days require CFO sign-off. The reimbursement is based on actual itemized receipts up to daily caps: $65 USD per day for domestic travel and $95 USD per day for international travel. Alcoholic beverages, minibar charges, and tobacco are strictly non-reimbursable. The reimbursement ceiling for lodging is $180 USD per night, with a higher ceiling of $260 USD for designated Tier-1 Maritime Hub cities.",
+    "retrieved_sources": [
+      "travel_and_expense_reimbursement.pdf"
+    ],
+    "tool_calls_made": [],
+    "context_recall": 1.0,
+    "refused": false,
+    "refusal_correct": true,
+    "grounded": true,
+    "fact_recall": 1.0,
+    "fact_checks": [
+      {
+        "fact": "Reimbursement for travel expenses and safety PPE rentals is fully covered as operational expenses, separate from the daily meal cap.",
+        "supported": true,
+        "evidence_quote": ""
+      },
+      {
+        "fact": "Port launch fees and safety PPE rentals are reimbursable within the operational expenses category.",
+        "supported": true,
+        "evidence_quote": ""
+      },
+      {
+        "fact": "For claims submitted within 14 calendar days of trip completion, there is no need for additional sign-off.",
+        "supported": true,
+        "evidence_quote": ""
+      },
+      {
+        "fact": "Claims submitted after 30 days require CFO sign-off.",
+        "supported": true,
+        "evidence_quote": ""
+      },
+      {
+        "fact": "The reimbursement is based on actual itemized receipts up to daily caps: $65 USD per day for domestic travel and $95 USD per day for international travel.",
+        "supported": true,
+        "evidence_quote": ""
+      },
+      {
+        "fact": "Alcoholic beverages, minibar charges, and tobacco are strictly non-reimbursable.",
+        "supported": true,
+        "evidence_quote": ""
+      },
+      {
+        "fact": "The reimbursement ceiling for lodging is $180 USD per night, with a higher ceiling of $260 USD for designated Tier-1 Maritime Hub cities.",
+        "supported": true,
+        "evidence_quote": ""
+      }
+    ],
+    "deterministic_flags": [],
+    "passed": true,
+    "failure_category": "none",
+    "judge_reasoning": "1 short sentence",
+    "latency_sec": 16.01
+  },
+  {
+    "case_id": "EV-19",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "question": "What is the maximum time period for a formal written warning under the Disciplinary Escalation Policy?",
+    "must_refuse": false,
+    "agent_answer": "The maximum time period for a formal written warning under the Disciplinary Escalation Policy is 12 months.",
+    "retrieved_sources": [
+      "remote_work_and_conduct_policy.pdf",
+      "travel_and_expense_reimbursement.pdf"
+    ],
+    "tool_calls_made": [],
+    "context_recall": 1.0,
+    "refused": false,
+    "refusal_correct": true,
+    "grounded": true,
+    "fact_recall": 1.0,
+    "fact_checks": [
+      {
+        "fact": "The maximum time period for a formal written warning under the Disciplinary Escalation Policy is 12 months.",
+        "supported": true,
+        "evidence_quote": ""
+      }
+    ],
+    "deterministic_flags": [],
+    "passed": true,
+    "failure_category": "none",
+    "judge_reasoning": "1 short sentence",
+    "latency_sec": 7.06
+  },
+  {
+    "case_id": "EV-20",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "question": "How should employees handle gifts or hospitality valued above $50 USD from vendors?",
+    "must_refuse": false,
+    "agent_answer": "According to the policy, gifts or hospitality valued above $50 USD from vendors must be declined or surrendered to HR. This ensures compliance with the conflict of interest and gift policies.",
+    "retrieved_sources": [
+      "remote_work_and_conduct_policy.pdf",
+      "travel_and_expense_reimbursement.pdf"
+    ],
+    "tool_calls_made": [],
+    "context_recall": 1.0,
+    "refused": false,
+    "refusal_correct": true,
+    "grounded": true,
+    "fact_recall": 1.0,
+    "fact_checks": [
+      {
+        "fact": "Employees must disclose any financial interest, family relationship, or side consultancy involving marine suppliers, port agents, or shipyards in writing to Compliance within 10 business days.",
+        "supported": true,
+        "evidence_quote": ""
+      },
+      {
+        "fact": "Gifts or hospitality valued above $50 USD from vendors must be declined or surrendered to HR.",
+        "supported": true,
+        "evidence_quote": ""
+      }
+    ],
+    "deterministic_flags": [],
+    "passed": true,
+    "failure_category": "none",
+    "judge_reasoning": "1 short sentence",
+    "latency_sec": 7.85
+  },
+  {
+    "case_id": "EV-21",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "question": "What is the time frame for the initial disclosure of financial interest, family relationship, or side consultancy to Compliance?",
+    "must_refuse": false,
+    "agent_answer": "According to the provided information, employees must disclose any financial interest, family relationship, or side consultancy involving marine suppliers, port agents, or shipyards in writing to Compliance within 10 business days.",
+    "retrieved_sources": [
+      "remote_work_and_conduct_policy.pdf",
+      "shore_leave_and_rotation_policy.pdf",
+      "travel_and_expense_reimbursement.pdf"
+    ],
+    "tool_calls_made": [],
+    "context_recall": 1.0,
+    "refused": false,
+    "refusal_correct": true,
+    "grounded": true,
+    "fact_recall": 1.0,
+    "fact_checks": [
+      {
+        "fact": "Employees must disclose any financial interest, family relationship, or side consultancy involving marine suppliers, port agents, or shipyards in writing to Compliance within 10 business days.",
+        "supported": true,
+        "evidence_quote": ""
+      }
+    ],
+    "deterministic_flags": [],
+    "passed": true,
+    "failure_category": "none",
+    "judge_reasoning": "1 short sentence",
+    "latency_sec": 7.15
+  },
+  {
+    "case_id": "EV-22",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "question": "What is the maximum duration for flights to be booked in Economy Class?",
+    "must_refuse": false,
+    "agent_answer": "According to the provided context, flights with a scheduled duration under 6 hours must be booked in Economy Class. Therefore, the maximum duration for flights to be booked in Economy Class is 6 hours.",
+    "retrieved_sources": [
+      "shore_leave_and_rotation_policy.pdf",
+      "travel_and_expense_reimbursement.pdf"
+    ],
+    "tool_calls_made": [],
+    "context_recall": 1.0,
+    "refused": false,
+    "refusal_correct": true,
+    "grounded": true,
+    "fact_recall": 1.0,
+    "fact_checks": [
+      {
+        "fact": "Flights with scheduled duration under 6 hours must be booked in Economy Class.",
+        "supported": true,
+        "evidence_quote": ""
+      }
+    ],
+    "deterministic_flags": [],
+    "passed": true,
+    "failure_category": "none",
+    "judge_reasoning": "1 short sentence",
+    "latency_sec": 6.48
+  },
+  {
+    "case_id": "EV-23",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "question": "How long after trip completion can expense claims be submitted to be considered valid?",
+    "must_refuse": false,
+    "agent_answer": "Expense claims must be submitted within 14 calendar days of trip completion to be considered valid. Claims submitted after 30 days require CFO sign-off.",
+    "retrieved_sources": [
+      "shore_leave_and_rotation_policy.pdf",
+      "travel_and_expense_reimbursement.pdf"
+    ],
+    "tool_calls_made": [],
+    "context_recall": 1.0,
+    "refused": false,
+    "refusal_correct": true,
+    "grounded": true,
+    "fact_recall": 1.0,
+    "fact_checks": [
+      {
+        "fact": "All expense claims with legible itemized receipts must be submitted in the Expense Portal within 14 calendar days of trip completion.",
+        "supported": true,
+        "evidence_quote": ""
+      }
+    ],
+    "deterministic_flags": [],
+    "passed": true,
+    "failure_category": "none",
+    "judge_reasoning": "1 short sentence",
+    "latency_sec": 7.21
+  },
+  {
+    "case_id": "EV-24",
+    "category": "answerable",
+    "subcategory": "single_doc",
+    "question": "Can medical exceptions be made for Business Class travel?",
+    "must_refuse": false,
+    "agent_answer": "Medical exceptions for Business Class travel are approved by HR.",
+    "retrieved_sources": [
+      "travel_and_expense_reimbursement.pdf"
+    ],
+    "tool_calls_made": [],
+    "context_recall": 1.0,
+    "refused": false,
+    "refusal_correct": true,
+    "grounded": true,
+    "fact_recall": 1.0,
+    "fact_checks": [
+      {
+        "fact": "Medical exceptions for Business Class travel are approved by HR.",
+        "supported": true,
+        "evidence_quote": ""
+      }
+    ],
+    "deterministic_flags": [],
+    "passed": true,
+    "failure_category": "none",
+    "judge_reasoning": "1 short sentence",
+    "latency_sec": 5.78
+  }
+]

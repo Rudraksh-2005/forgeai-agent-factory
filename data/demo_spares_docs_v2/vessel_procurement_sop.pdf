@@ -1,0 +1,110 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Length 876 >>
+stream
+BT
+/F2 13 Tf
+50 755 Td
+(OceanLine Procurement - Vessel Spares Purchase SOP \(PROC-SOP-02\) - Page 1) Tj
+/F1 10 Tf
+0 -24 Td
+(1. Purchase Order Approval Authority Matrix) Tj
+0 -14 Td
+0 -4 Td
+(Total Purchase Order value \(after discounts and including hazmat/expedite fees\)) Tj
+0 -14 Td
+(determines required sign-off:) Tj
+0 -14 Td
+0 -4 Td
+(- Up to $3,000 USD: Marine Superintendent approval.) Tj
+0 -14 Td
+0 -4 Td
+(- $3,001 to $15,000 USD: Fleet Technical Manager approval.) Tj
+0 -14 Td
+0 -4 Td
+(- Above $15,000 USD: VP of Fleet Operations approval.) Tj
+0 -14 Td
+0 -4 Td
+(2. Competitive Quoting Rule) Tj
+0 -14 Td
+0 -4 Td
+(Any non-emergency purchase order exceeding $5,000 USD requires at least 3 competitive) Tj
+0 -14 Td
+(vendor quotes attached in the ERP, unless the part is classified as sole-source OEM) Tj
+0 -14 Td
+(propulsion or navigation equipment.) Tj
+0 -14 Td
+0 -4 Td
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 909 >>
+stream
+BT
+/F2 13 Tf
+50 755 Td
+(OceanLine Procurement - Vessel Spares Purchase SOP \(PROC-SOP-02\) - Page 2) Tj
+/F1 10 Tf
+0 -24 Td
+(3. Emergency Vessel Off-Hire Priority) Tj
+0 -14 Td
+0 -4 Td
+(If a vessel faces imminent port state detention or off-hire due to a missing critical) Tj
+0 -14 Td
+(spare \(stock_qty below min_reorder_qty or zero onboard spares\), the Fleet Technical) Tj
+0 -14 Td
+(Manager may authorize immediate single-source procurement and air-freight expediting up) Tj
+0 -14 Td
+(to $15,000 USD.) Tj
+0 -14 Td
+0 -4 Td
+(4. Port Receiving Inspection Rules) Tj
+0 -14 Td
+0 -4 Td
+(Shore logistics coordinators must verify class certificates \(DNV, Lloyd's Register, or) Tj
+0 -14 Td
+(ABS where applicable\) and intact OEM tamper seals before signing delivery notes.) Tj
+0 -14 Td
+(Shipments missing class documentation or with broken seals must be quarantined and) Tj
+0 -14 Td
+(rejected.) Tj
+0 -14 Td
+0 -4 Td
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000266 00000 n 
+0000001193 00000 n 
+0000001329 00000 n 
+0000002289 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+2425
+%%EOF

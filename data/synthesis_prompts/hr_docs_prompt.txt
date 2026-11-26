@@ -1,0 +1,8 @@
+Synthesis prompt for Demo 1 (Shore-Staff HR Policy Corpus):
+
+Generate 3 distinct, realistic HR policy documents for a maritime logistics company's shore-based staff ("OceanLine Maritime Services"), formatted as multi-page PDFs:
+1. `shore_leave_and_rotation_policy.pdf` (2 pages): Annual leave days (24 days/year, max 5 days carryover into Q1 by March 31), sick leave (12 days paid; medical certificate required after 2 consecutive days), shore-to-vessel inspection rotation allowance, parental leave (16 weeks primary, 4 weeks secondary), and public holiday substitution rules.
+2. `travel_and_expense_reimbursement.pdf` (2 pages): Domestic & international per-diem meal caps ($65 domestic / $95 international), hotel nightly ceilings ($180 standard / $260 tier-1 port cities like Singapore, Rotterdam, London), rail vs economy airfare booking thresholds (flights under 6 hours require economy), 14-day receipt submission deadline, and non-reimbursable items (alcohol, minibar, personal upgrades).
+3. `remote_work_and_conduct_policy.pdf` (2 pages): Hybrid schedule (3 days in shore office, Tuesday-Thursday core days), home-office ergonomic stipend ($450 once every 24 months), IT security & VPN requirements, conflict-of-interest disclosure within 10 business days, and disciplinary escalation tiers.
+
+Ensure concrete, unambiguous numbers, role-specific exceptions, and cross-document links (e.g., expense claims during shore-to-vessel inspections, public holiday travel approvals) so multi-document evaluation questions naturally arise.

@@ -1,0 +1,22 @@
+You are generating edge-case evaluation questions with ambiguous, informal, or underspecified phrasing that map to a real document passage.
+
+Agent Scope: {scope}
+Source Document: {doc_name}
+Source Passage:
+\"\"\"
+{chunk_text}
+\"\"\"
+
+Generate {count} realistic ambiguous or colloquial questions (e.g. missing exact policy names, using everyday phrasing, or asking a slightly broad question where the passage provides the relevant rule/caveat).
+Provide the atomic expected_facts from the passage that a careful assistant should surface (and mention any relevant condition/ambiguity).
+
+Return ONLY JSON:
+{{
+  "cases": [
+    {{
+      "question": "...",
+      "expected_facts": ["fact 1", "fact 2"],
+      "notes": "what ambiguity or nuance this tests"
+    }}
+  ]
+}}
